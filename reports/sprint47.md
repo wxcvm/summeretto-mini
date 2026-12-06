@@ -1,0 +1,8 @@
+# Sprint 47 — query-chunked attention
+
+Verified Sprint46 full checkpoint SHA256 6a2d5216eb8fe77b7b6c60d800116361651ef7737739340e32378b7ef5e3f339. 10691136 independent parameters, 6624 vocabulary. Query chunk size 512; each chunk attends to all causal key positions, no history truncation. Explicit rectangular boolean mask; still quadratic total attention work. 1024-token fixed-input last-logit max error 0, all parameter-gradient max error 9.5367431640625e-7. Single sequential timing native .329497412 s, chunked .280560717 s, no warmup/repeated benchmark; not general speed or RSS improvement. 14/14 local tests (Sprint43–47), not full repository. Attempted 32768-token native SDPA/rematerialization update exceeded execution timeout and produced no checkpoint; excluded. Successful separate run with 4096 tokens, chunked SDPA plus rematerialization, one supervised next-digit target and one optimizer update, loss 2.7404363, grad norm 43.27959, embedding change .0001132786, 2.11466 s, peak RSS 765.242 MiB (whole process). No recall or language quality assessment in this round. Candidate context field is 4096; prior 16384 checkpoint retained. No 32K training success, 8192 vocabulary, 102M recovery, 3B or effective 256K recall. No weights published.
+
+Resume SHA256 aa3cce47e1cf9a38b18dd8a07b49405108bc879a5c327a9b856c1f6511cbfd66.
+Weights SHA256 f35ce8ed908f3b3515abce89743735bcc8c6a572827b239f305da43bf93e7b5a.
+
+Reproduce: python train47.py --checkpoint PATH_TO_SPRINT46 --expected-sha 6a2d5216eb8fe77b7b6c60d800116361651ef7737739340e32378b7ef5e3f339 --out outputs/s47 --length 4096 --chunk 512 --chunked
