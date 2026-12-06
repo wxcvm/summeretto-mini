@@ -1,0 +1,275 @@
+{
+  "config": {
+    "bucket_plans": {
+      "math.add": [
+        8,
+        8
+      ],
+      "math.cmp": [
+        8,
+        8
+      ],
+      "math.missing": [
+        8,
+        8
+      ],
+      "math.mixed": [
+        8,
+        8
+      ],
+      "math.mul": [
+        22,
+        10
+      ],
+      "math.sub": [
+        8,
+        8
+      ]
+    },
+    "dedupe": "instance_key + prompt+target text across splits",
+    "split_generation_order": [
+      "test",
+      "val",
+      "train"
+    ],
+    "test_frozen": true
+  },
+  "counts": {
+    "test": 1380,
+    "train": 9050,
+    "val": 930
+  },
+  "created_for": "summeretto-mini teacher/deepseek (1,235,456-param, 6-layer, context 192)",
+  "format": "summeretto-teacher-deepseek-curriculum-v1",
+  "generator": "src/gen_curriculum.py",
+  "generator_sha256": "84c1c9932b80fa9c609ec2b7e5eaa191934c178765f6391c88d66f0eb436b0c2",
+  "leakage": {
+    "duplicate_texts_test": 0,
+    "duplicate_texts_train": 0,
+    "duplicate_texts_val": 0,
+    "id_overlap_train_test": 0,
+    "text_overlap_train_test": 0,
+    "text_overlap_train_val": 0,
+    "text_overlap_val_test": 0
+  },
+  "max_tokens": 170,
+  "notes": [
+    "All samples are synthetic (self-written templates, programmatically instantiated); no third-party corpus text is used.",
+    "test was generated first and is frozen; train/val never reuse a test instance or rendered text.",
+    "Chinese text uses only the tokenizer's 682-char Han whitelist; ASCII digits/punctuation are unrestricted.",
+    "val is for checkpoint selection only; test must not be used for tuning."
+  ],
+  "seeds": {
+    "test": 1592598647,
+    "train": 1592590402,
+    "val": 3237998099
+  },
+  "special_tokens": {
+    "bos": 1,
+    "eos": 2,
+    "pad": 0
+  },
+  "splits": {
+    "test": {
+      "bytes": 358285,
+      "count": 1380,
+      "domains": {
+        "code": 340,
+        "logic": 340,
+        "math": 360,
+        "zh": 340
+      },
+      "file": "test.jsonl",
+      "sha256": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+      "tasks": {
+        "code.complete": 170,
+        "code.eval": 170,
+        "logic.rank": 85,
+        "logic.seq": 85,
+        "logic.syllogism": 85,
+        "logic.transitive": 85,
+        "math.add": 60,
+        "math.cmp": 60,
+        "math.missing": 60,
+        "math.mixed": 60,
+        "math.mul": 60,
+        "math.sub": 60,
+        "zh.antonym": 85,
+        "zh.reading": 85,
+        "zh.senttype": 85,
+        "zh.synonym": 85
+      },
+      "tokens": {
+        "max": 77,
+        "mean": 36.573,
+        "min": 13,
+        "p50": 32,
+        "p95": 68
+      }
+    },
+    "train": {
+      "bytes": 2404335,
+      "count": 9050,
+      "domains": {
+        "code": 2200,
+        "logic": 2500,
+        "math": 2250,
+        "zh": 2100
+      },
+      "file": "train.jsonl",
+      "sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+      "tasks": {
+        "code.complete": 1100,
+        "code.eval": 1100,
+        "logic.rank": 550,
+        "logic.seq": 800,
+        "logic.syllogism": 550,
+        "logic.transitive": 600,
+        "math.add": 450,
+        "math.cmp": 400,
+        "math.missing": 400,
+        "math.mixed": 400,
+        "math.mul": 200,
+        "math.sub": 400,
+        "zh.antonym": 400,
+        "zh.reading": 1000,
+        "zh.senttype": 300,
+        "zh.synonym": 400
+      },
+      "tokens": {
+        "max": 75,
+        "mean": 37.937,
+        "min": 13,
+        "p50": 33,
+        "p95": 70
+      }
+    },
+    "val": {
+      "bytes": 234800,
+      "count": 930,
+      "domains": {
+        "code": 200,
+        "logic": 220,
+        "math": 230,
+        "zh": 280
+      },
+      "file": "val.jsonl",
+      "sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+      "tasks": {
+        "code.complete": 100,
+        "code.eval": 100,
+        "logic.rank": 60,
+        "logic.seq": 60,
+        "logic.syllogism": 50,
+        "logic.transitive": 50,
+        "math.add": 40,
+        "math.cmp": 40,
+        "math.missing": 40,
+        "math.mixed": 40,
+        "math.mul": 30,
+        "math.sub": 40,
+        "zh.antonym": 60,
+        "zh.reading": 100,
+        "zh.senttype": 60,
+        "zh.synonym": 60
+      },
+      "tokens": {
+        "max": 79,
+        "mean": 35.977,
+        "min": 13,
+        "p50": 32,
+        "p95": 68
+      }
+    }
+  },
+  "tasks": {
+    "code.complete": {
+      "test": 170,
+      "train": 1100,
+      "val": 100
+    },
+    "code.eval": {
+      "test": 170,
+      "train": 1100,
+      "val": 100
+    },
+    "logic.rank": {
+      "test": 85,
+      "train": 550,
+      "val": 60
+    },
+    "logic.seq": {
+      "test": 85,
+      "train": 800,
+      "val": 60
+    },
+    "logic.syllogism": {
+      "test": 85,
+      "train": 550,
+      "val": 50
+    },
+    "logic.transitive": {
+      "test": 85,
+      "train": 600,
+      "val": 50
+    },
+    "math.add": {
+      "test": 60,
+      "train": 450,
+      "val": 40
+    },
+    "math.cmp": {
+      "test": 60,
+      "train": 400,
+      "val": 40
+    },
+    "math.missing": {
+      "test": 60,
+      "train": 400,
+      "val": 40
+    },
+    "math.mixed": {
+      "test": 60,
+      "train": 400,
+      "val": 40
+    },
+    "math.mul": {
+      "test": 60,
+      "train": 200,
+      "val": 30
+    },
+    "math.sub": {
+      "test": 60,
+      "train": 400,
+      "val": 40
+    },
+    "zh.antonym": {
+      "test": 85,
+      "train": 400,
+      "val": 60
+    },
+    "zh.reading": {
+      "test": 85,
+      "train": 1000,
+      "val": 100
+    },
+    "zh.senttype": {
+      "test": 85,
+      "train": 300,
+      "val": 60
+    },
+    "zh.synonym": {
+      "test": 85,
+      "train": 400,
+      "val": 60
+    }
+  },
+  "tokenizer": {
+    "context": 192,
+    "han_whitelist": 682,
+    "layers": 6,
+    "path": "/root/workspace/work/baseline/tokenizer_sprint05.json",
+    "sha256": "aabcaddba1aca24852008a10f404af6f6a9578e78fe4bd8a86156599869752f2",
+    "vocab": 1706
+  }
+}

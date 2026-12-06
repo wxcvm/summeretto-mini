@@ -1,0 +1,1225 @@
+{
+  "scope": "Teacher DeepSeek frozen-test evaluation; deterministic greedy; not a release",
+  "checkpoint": {
+    "path": "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step600.pt",
+    "sha256": "65f1eb5ceebd80dd93edca10c6e2774fa1927bf40cd7baa8f2d73109e9b64767",
+    "format": "teacher_deepseek_v1_sprint05_continued",
+    "params": 1235456,
+    "context": 192,
+    "layers": 6,
+    "vocab": 1706
+  },
+  "test_data": {
+    "path": "data/test.jsonl",
+    "sha256": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+    "rows": 160
+  },
+  "limit_per_domain": 0,
+  "limit_per_task": 10,
+  "sample_n": 0,
+  "sample_seed": 1234,
+  "teacher_forced": {
+    "math.add": {
+      "loss": 2.1332471575055805,
+      "token_accuracy": 0.4,
+      "tokens": 35,
+      "n": 10
+    },
+    "math.sub": {
+      "loss": 1.9725520485325863,
+      "token_accuracy": 0.3684210526315789,
+      "tokens": 38,
+      "n": 10
+    },
+    "math.mul": {
+      "loss": 1.8931594059385102,
+      "token_accuracy": 0.4482758620689655,
+      "tokens": 29,
+      "n": 10
+    },
+    "math.cmp": {
+      "loss": 0.8475873947143555,
+      "token_accuracy": 0.8,
+      "tokens": 20,
+      "n": 10
+    },
+    "math.missing": {
+      "loss": 1.9151190396012931,
+      "token_accuracy": 0.4482758620689655,
+      "tokens": 29,
+      "n": 10
+    },
+    "math.mixed": {
+      "loss": 2.014765845404731,
+      "token_accuracy": 0.4722222222222222,
+      "tokens": 36,
+      "n": 10
+    },
+    "code.complete": {
+      "loss": 0.5242056310529539,
+      "token_accuracy": 0.863905325443787,
+      "tokens": 169,
+      "n": 10
+    },
+    "code.eval": {
+      "loss": 2.5721888224283855,
+      "token_accuracy": 0.5,
+      "tokens": 30,
+      "n": 10
+    },
+    "zh.reading": {
+      "loss": 3.2394345092773436,
+      "token_accuracy": 0.52,
+      "tokens": 25,
+      "n": 10
+    },
+    "zh.synonym": {
+      "loss": 0.7141098499298095,
+      "token_accuracy": 0.85,
+      "tokens": 20,
+      "n": 10
+    },
+    "zh.antonym": {
+      "loss": 2.425345039367676,
+      "token_accuracy": 0.7,
+      "tokens": 20,
+      "n": 10
+    },
+    "zh.senttype": {
+      "loss": 0.9504275321960449,
+      "token_accuracy": 0.8,
+      "tokens": 20,
+      "n": 10
+    },
+    "logic.seq": {
+      "loss": 1.958656946818034,
+      "token_accuracy": 0.36666666666666664,
+      "tokens": 30,
+      "n": 10
+    },
+    "logic.syllogism": {
+      "loss": 0.47577743530273436,
+      "token_accuracy": 0.7,
+      "tokens": 20,
+      "n": 10
+    },
+    "logic.transitive": {
+      "loss": 0.46635165214538576,
+      "token_accuracy": 0.8,
+      "tokens": 20,
+      "n": 10
+    },
+    "logic.rank": {
+      "loss": 2.9549481709798178,
+      "token_accuracy": 0.5333333333333333,
+      "tokens": 30,
+      "n": 10
+    }
+  },
+  "generation": {
+    "per_task": {
+      "math.add": {
+        "domain": "math",
+        "n": 10,
+        "exact": 0,
+        "tokens": 18,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "math.sub": {
+        "domain": "math",
+        "n": 10,
+        "exact": 0,
+        "tokens": 16,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "math.mul": {
+        "domain": "math",
+        "n": 10,
+        "exact": 0,
+        "tokens": 17,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "math.cmp": {
+        "domain": "math",
+        "n": 10,
+        "exact": 6,
+        "tokens": 10,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "math.missing": {
+        "domain": "math",
+        "n": 10,
+        "exact": 1,
+        "tokens": 15,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "math.mixed": {
+        "domain": "math",
+        "n": 10,
+        "exact": 0,
+        "tokens": 19,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "code.complete": {
+        "domain": "code",
+        "n": 10,
+        "exact": 0,
+        "tokens": 140,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 6,
+        "ast_exact": 0,
+        "code_n": 10,
+        "elapsed_s": 0.0
+      },
+      "code.eval": {
+        "domain": "code",
+        "n": 10,
+        "exact": 0,
+        "tokens": 38,
+        "empty": 2,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "zh.reading": {
+        "domain": "zh",
+        "n": 10,
+        "exact": 2,
+        "tokens": 12,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "zh.synonym": {
+        "domain": "zh",
+        "n": 10,
+        "exact": 7,
+        "tokens": 10,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "zh.antonym": {
+        "domain": "zh",
+        "n": 10,
+        "exact": 4,
+        "tokens": 10,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "zh.senttype": {
+        "domain": "zh",
+        "n": 10,
+        "exact": 6,
+        "tokens": 10,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "logic.seq": {
+        "domain": "logic",
+        "n": 10,
+        "exact": 0,
+        "tokens": 22,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "logic.syllogism": {
+        "domain": "logic",
+        "n": 10,
+        "exact": 4,
+        "tokens": 10,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "logic.transitive": {
+        "domain": "logic",
+        "n": 10,
+        "exact": 6,
+        "tokens": 10,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      },
+      "logic.rank": {
+        "domain": "logic",
+        "n": 10,
+        "exact": 0,
+        "tokens": 18,
+        "empty": 0,
+        "valid_utf8": 10,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "elapsed_s": 0.0
+      }
+    },
+    "by_domain": {
+      "math": {
+        "n": 60,
+        "exact": 7,
+        "tokens": 95,
+        "empty": 0,
+        "valid_utf8": 60,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "exact_rate": 0.11666666666666667,
+        "syntax_rate": null,
+        "ast_exact_rate": null
+      },
+      "code": {
+        "n": 20,
+        "exact": 0,
+        "tokens": 178,
+        "empty": 2,
+        "valid_utf8": 20,
+        "syntax": 6,
+        "ast_exact": 0,
+        "code_n": 10,
+        "exact_rate": 0.0,
+        "syntax_rate": 0.6,
+        "ast_exact_rate": 0.0
+      },
+      "zh": {
+        "n": 40,
+        "exact": 19,
+        "tokens": 42,
+        "empty": 0,
+        "valid_utf8": 40,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "exact_rate": 0.475,
+        "syntax_rate": null,
+        "ast_exact_rate": null
+      },
+      "logic": {
+        "n": 40,
+        "exact": 10,
+        "tokens": 60,
+        "empty": 0,
+        "valid_utf8": 40,
+        "syntax": 0,
+        "ast_exact": 0,
+        "code_n": 0,
+        "exact_rate": 0.25,
+        "syntax_rate": null,
+        "ast_exact_rate": null
+      }
+    },
+    "overall": {
+      "n": 160,
+      "exact": 36,
+      "tokens": 375,
+      "empty": 2,
+      "valid_utf8": 160,
+      "syntax": 6,
+      "ast_exact": 0,
+      "code_n": 10,
+      "exact_rate": 0.225,
+      "syntax_rate": 0.6,
+      "ast_exact_rate": 0.0
+    }
+  },
+  "samples": {
+    "math.add": [
+      {
+        "id": "test-math-add-00000",
+        "prompt": "3加91等于多少?\nA:",
+        "target": "94",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-add-00001",
+        "prompt": "73加68等于多少?\nA:",
+        "target": "141",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-add-00002",
+        "prompt": "What is the sum of 9 and 8?\nA:",
+        "target": "17",
+        "output": "112",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-add-00003",
+        "prompt": "What is the sum of 57 and 33?\nA:",
+        "target": "90",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-add-00004",
+        "prompt": "39 + 28 =\nA:",
+        "target": "67",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "math.sub": [
+      {
+        "id": "test-math-sub-00000",
+        "prompt": "计算: 366 - 25\nA:",
+        "target": "341",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-sub-00001",
+        "prompt": "460减228等于多少?\nA:",
+        "target": "232",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-sub-00002",
+        "prompt": "153减39等于多少?\nA:",
+        "target": "114",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-sub-00003",
+        "prompt": "What is 994 - 859?\nA:",
+        "target": "135",
+        "output": "111",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-sub-00004",
+        "prompt": "358 - 127 =\nA:",
+        "target": "231",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "math.mul": [
+      {
+        "id": "test-math-mul-00000",
+        "prompt": "12乘2等于多少?\nA:",
+        "target": "24",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-mul-00001",
+        "prompt": "10 * 1 =\nA:",
+        "target": "10",
+        "output": "11",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-mul-00002",
+        "prompt": "9 * 9 =\nA:",
+        "target": "81",
+        "output": "11",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-mul-00003",
+        "prompt": "计算: 8 乘 8\nA:",
+        "target": "64",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-mul-00004",
+        "prompt": "What is 10 * 3?\nA:",
+        "target": "30",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "math.cmp": [
+      {
+        "id": "test-math-cmp-00000",
+        "prompt": "Fill >, < or = in the blank: 459 ? 661\nA:",
+        "target": "<",
+        "output": ">",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-cmp-00001",
+        "prompt": "计算比较: 431 与 228 的大小,选>,<或=\nA:",
+        "target": ">",
+        "output": ">",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-cmp-00002",
+        "prompt": "Compare 632 and 632. Use >, < or =:\nA:",
+        "target": "=",
+        "output": ">",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-cmp-00003",
+        "prompt": "计算比较: 220 与 431 的大小,选>,<或=\nA:",
+        "target": "<",
+        "output": ">",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-cmp-00004",
+        "prompt": "计算比较: 725 与 305 的大小,选>,<或=\nA:",
+        "target": ">",
+        "output": ">",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "math.missing": [
+      {
+        "id": "test-math-missing-00000",
+        "prompt": "44 + ? = 62\nA:",
+        "target": "18",
+        "output": "11",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-missing-00001",
+        "prompt": "22加?等于78,缺的数是\nA:",
+        "target": "56",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-missing-00002",
+        "prompt": "? + 49 = 131\nA:",
+        "target": "82",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-missing-00003",
+        "prompt": "25加?等于32,缺的数是\nA:",
+        "target": "7",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-missing-00004",
+        "prompt": "86 + ? = 134\nA:",
+        "target": "48",
+        "output": "11",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "math.mixed": [
+      {
+        "id": "test-math-mixed-00000",
+        "prompt": "What is 7 * 9 + 60?\nA:",
+        "target": "123",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-mixed-00001",
+        "prompt": "94加83再减37等于多少?\nA:",
+        "target": "140",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-mixed-00002",
+        "prompt": "4乘3再加77等于多少?\nA:",
+        "target": "89",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-mixed-00003",
+        "prompt": "What is 7 * 2 + 44?\nA:",
+        "target": "58",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-math-mixed-00004",
+        "prompt": "4乘2再加61等于多少?\nA:",
+        "target": "69",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "code.complete": [
+      {
+        "id": "test-code-complete-00000",
+        "prompt": "# 写函数 mul_x,返回 a 乘 7 加 7 的结果。\ndef mul_x(a, b):\n    ",
+        "target": "return a * 7 + 7\n",
+        "output": "return a * 2 + 2\n",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": true,
+        "ast_exact": false
+      },
+      {
+        "id": "test-code-complete-00001",
+        "prompt": "# 写函数 mod_x,返回 a 与 b相除取整的结果。\ndef mod_x(a, b):\n    ",
+        "target": "return a // b\n",
+        "output": "return a b\n",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": false,
+        "ast_exact": null
+      },
+      {
+        "id": "test-code-complete-00002",
+        "prompt": "# 写函数 add_x,若 a 不等于 b 返回 4,否则返回 8。\ndef add_x(a, b):\n    ",
+        "target": "if a != b:\n        return 4\n    return 8\n",
+        "output": "if a != b:\n        return 0\n    return 1\n",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": true,
+        "ast_exact": false
+      },
+      {
+        "id": "test-code-complete-00003",
+        "prompt": "# 写函数 sub_x,返回 a 与 b相加的结果。\ndef sub_x(a, b):\n    ",
+        "target": "return a + b\n",
+        "output": "return a b\n",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": false,
+        "ast_exact": null
+      },
+      {
+        "id": "test-code-complete-00004",
+        "prompt": "# 写函数 mod_x,若 a 小于 b 返回 6,否则返回 0。\ndef mod_x(a, b):\n    ",
+        "target": "if a < b:\n        return 6\n    return 0\n",
+        "output": "if a b:\n        return b\n",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": false,
+        "ast_exact": null
+      }
+    ],
+    "code.eval": [
+      {
+        "id": "test-code-eval-00000",
+        "prompt": "def mod_x(a, b):\n    if a < b:\n        return 0\n    return 2\n\nQ: mod_x(8, 5) 的输出是\nA:",
+        "target": "2",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-code-eval-00001",
+        "prompt": "def add_x(a, b):\n    if a >= b:\n        return 9\n    return 8\n\nQ: add_x(9, 6) 的输出是\nA:",
+        "target": "9",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-code-eval-00002",
+        "prompt": "def sub_x(s):\n    return s + \"!!\"\n\nQ: sub_x(\"kim\") 的输出是\nA:",
+        "target": "kim!!",
+        "output": "\n",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-code-eval-00003",
+        "prompt": "def add_x(a, b):\n    return a - b\n\nQ: add_x(6, 7) 的输出是\nA:",
+        "target": "-1",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-code-eval-00004",
+        "prompt": "def add_x(s):\n    return s + \"?\"\n\nQ: add_x(\"li\") 的输出是\nA:",
+        "target": "li?",
+        "output": " + * + + + b:\n",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "zh.reading": [
+      {
+        "id": "test-zh-reading-00000",
+        "prompt": "小书有6只猫,小海有8只猫。小海比小书多几只猫?\nA:",
+        "target": "2",
+        "output": "1",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-reading-00001",
+        "prompt": "读: 小风现在在海边。小风是现在在海边还是昨天在海边?\nA:",
+        "target": "现在",
+        "output": "说",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-reading-00002",
+        "prompt": "小风有7只猫,小河有2只猫。两人中猫多的是\nA:",
+        "target": "小风",
+        "output": "小山",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-reading-00003",
+        "prompt": "读: 小海在树下,小海有1个灯。小海有3个灯,对还是错?\nA:",
+        "target": "错",
+        "output": "错",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-reading-00004",
+        "prompt": "读: 小海在桥上,小海有7只鸟。小海有3只鸟,对还是错?\nA:",
+        "target": "错",
+        "output": "错",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "zh.synonym": [
+      {
+        "id": "test-zh-synonym-00000",
+        "prompt": "读: 小河说,'净'和'递'意思相同。这句对还是错?\nA:",
+        "target": "错",
+        "output": "错",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-synonym-00001",
+        "prompt": "小书说:'送'和'递'意思相同。小书说对还是错?\nA:",
+        "target": "对",
+        "output": "对",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-synonym-00002",
+        "prompt": "小书问: 与'使'意思相同的是'用'还是'送'?\nA:",
+        "target": "用",
+        "output": "对",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-synonym-00003",
+        "prompt": "小河说:'使'和'用'意思相同。小河说对还是错?\nA:",
+        "target": "对",
+        "output": "对",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-synonym-00004",
+        "prompt": "小风说:'使'和'用'意思相同。小风说对还是错?\nA:",
+        "target": "对",
+        "output": "对",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "zh.antonym": [
+      {
+        "id": "test-zh-antonym-00000",
+        "prompt": "小海说'满'和'空'意思相同,小海说对还是错?\nA:",
+        "target": "错",
+        "output": "错",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-antonym-00001",
+        "prompt": "小风问: 与'满'对应的是'空'还是'湿'?\nA:",
+        "target": "空",
+        "output": "问",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-antonym-00002",
+        "prompt": "小河问: 与'静'对应的是'动'还是'湿'?\nA:",
+        "target": "动",
+        "output": "问",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-antonym-00003",
+        "prompt": "小河问: 与'动'对应的是'静'还是'满'?\nA:",
+        "target": "静",
+        "output": "问",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-antonym-00004",
+        "prompt": "读: 小海说,'动'和'静'意思相同。这句对还是错?\nA:",
+        "target": "错",
+        "output": "错",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "zh.senttype": [
+      {
+        "id": "test-zh-senttype-00000",
+        "prompt": "读: 小海有1个灯。\n这句在问还是在说?\nA:",
+        "target": "说",
+        "output": "说",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-senttype-00001",
+        "prompt": "读: 小海有8只猫和1只鸟。\n这句在问还是在说?\nA:",
+        "target": "说",
+        "output": "说",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-senttype-00002",
+        "prompt": "下面这句在问还是在说: 小海现在在树下。\nA:",
+        "target": "说",
+        "output": "说",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-senttype-00003",
+        "prompt": "下面这句在问还是在说: 小书昨天在树下。\nA:",
+        "target": "说",
+        "output": "说",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-zh-senttype-00004",
+        "prompt": "读: 小海是在海边还是在桥上?\n这句在问还是在说?\nA:",
+        "target": "问",
+        "output": "说",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "logic.seq": [
+      {
+        "id": "test-logic-seq-00000",
+        "prompt": "Continue the sequence: 25, 34, 43, 52, __\nA:",
+        "target": "61",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-seq-00001",
+        "prompt": "看数列: 20, 27, 34, 41, ? 下一项是\nA:",
+        "target": "48",
+        "output": "1111",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-seq-00002",
+        "prompt": "Continue the sequence: 2, 4, 8, 16, __\nA:",
+        "target": "32",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-seq-00003",
+        "prompt": "数列 17, 24, 21, 28, 下一项是\nA:",
+        "target": "25",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-seq-00004",
+        "prompt": "What is the next number: 24, 27, 30, 33 ?\nA:",
+        "target": "36",
+        "output": "12",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "logic.syllogism": [
+      {
+        "id": "test-logic-syllogism-00000",
+        "prompt": "All plants are things. Max is not a thing. So Max is not a plant. True or False?\nA:",
+        "target": "True",
+        "output": "False",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-syllogism-00001",
+        "prompt": "All rivers are things. Jon is not a river. So Jon is not a thing. True or False?\nA:",
+        "target": "False",
+        "output": "True",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-syllogism-00002",
+        "prompt": "所有树都是植物。小书是植物。小书是树,对还是错?\nA:",
+        "target": "错",
+        "output": "对",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-syllogism-00003",
+        "prompt": "所有植物都是物。小海是植物。小海是物,对还是错?\nA:",
+        "target": "对",
+        "output": "对",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-syllogism-00004",
+        "prompt": "All dogs are animals. Jon is not an animal. So Jon is not a dog. True or False?\nA:",
+        "target": "True",
+        "output": "True",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "logic.transitive": [
+      {
+        "id": "test-logic-transitive-00000",
+        "prompt": "小河比小风大,小风比小书大。小河比小书大,对还是错?\nA:",
+        "target": "对",
+        "output": "错",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-transitive-00001",
+        "prompt": "小海比小书大,小书比小风大,小风比小河大。小河比小海大,对还是错?\nA:",
+        "target": "错",
+        "output": "错",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-transitive-00002",
+        "prompt": "小海比小书长,小书比小风长。小海比小风长,对还是错?\nA:",
+        "target": "对",
+        "output": "错",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-transitive-00003",
+        "prompt": "小海比小河早,小河比小书早,小书比小风早。小风比小海早,对还是错?\nA:",
+        "target": "错",
+        "output": "错",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-transitive-00004",
+        "prompt": "Lin is taller than Kim. Kim is taller than Jon. Jon is taller than Max. So Max is taller than Lin. True or False?\nA:",
+        "target": "False",
+        "output": "False",
+        "exact": true,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ],
+    "logic.rank": [
+      {
+        "id": "test-logic-rank-00000",
+        "prompt": "3人排位。小河在小书前面,小书在小风前面。最前面的是\nA:",
+        "target": "小河",
+        "output": "小光",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-rank-00001",
+        "prompt": "3人排位。小风在小河后面,小河在小书后面。最前面的是\nA:",
+        "target": "小书",
+        "output": "小光",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-rank-00002",
+        "prompt": "读: 3人排位。小海在2位,小河在小海前面,小风在小海后面。问: 1位的是\nA:",
+        "target": "小河",
+        "output": "小山",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-rank-00003",
+        "prompt": "Three people line up. Kim is in position 2. Lin is ahead of Kim. Jon is behind Kim. Who is in position 3?\nA:",
+        "target": "Jon",
+        "output": "True",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      },
+      {
+        "id": "test-logic-rank-00004",
+        "prompt": "3人排位。小海在小书后面,小书在小河后面。最前面的是\nA:",
+        "target": "小河",
+        "output": "小光",
+        "exact": false,
+        "valid_utf8": true,
+        "syntax": null,
+        "ast_exact": null
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.12.15",
+    "torch": "2.10.0+cpu",
+    "machine": "aarch64",
+    "threads": 2
+  },
+  "generation_seconds": 121.98,
+  "wall_seconds": 142.55,
+  "peak_rss_mib": 268.3
+}

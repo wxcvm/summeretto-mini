@@ -1,0 +1,427 @@
+{
+ "hashes": {
+  "data/test.jsonl": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/data/test.jsonl",
+   "expected": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+   "actual": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+   "ok": true
+  },
+  "data/val.jsonl": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/data/val.jsonl",
+   "expected": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+   "actual": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+   "ok": true
+  },
+  "data/train.jsonl": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/data/train.jsonl",
+   "expected": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+   "actual": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+   "ok": true
+  },
+  "replay/legacy_replay.jsonl": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/replay/legacy_replay.jsonl",
+   "expected": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08",
+   "actual": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08",
+   "ok": true
+  },
+  "baseline_sprint05.pt": {
+   "path": "/root/workspace/work/baseline/sprint06repo/summeretto-mini/checkpoints/sprint05.pt",
+   "expected": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+   "actual": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+   "ok": true
+  }
+ },
+ "leakage": {
+  "train_rows": 9050,
+  "val_rows": 930,
+  "test_rows": 1380,
+  "exact_prompt_target_overlap": 0,
+  "examples": [],
+  "train_prompt_equals_test_prompt": 0,
+  "prompt_examples": [],
+  "train_target_equals_a_test_target": 6429,
+  "target_examples": [
+   "train-math-add-00003",
+   "train-math-add-00004",
+   "train-math-add-00006",
+   "train-math-add-00009",
+   "train-math-add-00010"
+  ],
+  "id_overlap": 0,
+  "test_prompt_substring_of_train_file": 0,
+  "test_target_substring_of_train_file": 852,
+  "test_prompt_in_replay_text": 0,
+  "test_val_exact_overlap": 0,
+  "test_rows_with_20char_shingle_in_sampled_train": 524,
+  "shingle_examples": [
+   "test-math-add-00002",
+   "test-math-add-00003",
+   "test-math-add-00016",
+   "test-math-add-00023",
+   "test-math-add-00035"
+  ],
+  "distinct_test_targets": 362,
+  "distinct_train_targets": 1010,
+  "note": "exact rendered text (prompt+target) overlap is the leakage criterion; target equality counts are coincidence among a tiny closed answer set, and 20-char shingles are shared template phrasing (e.g. same task template), not instance reuse",
+  "manifest_claims": {
+   "text_overlap_train_test": 0
+  }
+ },
+ "test_data_validity": {
+  "math_bad": 0,
+  "math_examples": [],
+  "code_complete_bad": 0,
+  "code_examples": [],
+  "code_eval_bad": 0,
+  "eval_examples": [],
+  "logic_meta_answer_mismatch": 0,
+  "logic_examples": []
+ },
+ "checkpoints": {
+  "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step100.pt": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step100.pt",
+   "exists": true,
+   "sha256": "ea72d61886390afed928d01092dadb3f7632164556b0a8429ce48bf61a709f62",
+   "format": "teacher_deepseek_v1_sprint05_continued",
+   "basesha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+   "base_ok": true,
+   "layers": 6,
+   "context": 192,
+   "vocab_chars": 682,
+   "merges": 765,
+   "meta_keys": [
+    "seed",
+    "steps",
+    "tag"
+   ],
+   "meta": {
+    "seed": 505,
+    "steps": 100,
+    "tag": "c6"
+   },
+   "embedded_data_hashes": {
+    "train_sha256": null,
+    "val_sha256": null,
+    "replay_sha256": null
+   }
+  },
+  "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step300.pt": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step300.pt",
+   "exists": true,
+   "sha256": "af0e17ed5f2f15856ab33cfe5b0edf89ee8a383acdba3b16f7bf97ee67f46a4b",
+   "format": "teacher_deepseek_v1_sprint05_continued",
+   "basesha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+   "base_ok": true,
+   "layers": 6,
+   "context": 192,
+   "vocab_chars": 682,
+   "merges": 765,
+   "meta_keys": [
+    "seed",
+    "steps",
+    "tag"
+   ],
+   "meta": {
+    "seed": 505,
+    "steps": 300,
+    "tag": "c6"
+   },
+   "embedded_data_hashes": {
+    "train_sha256": null,
+    "val_sha256": null,
+    "replay_sha256": null
+   }
+  },
+  "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step600.pt": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step600.pt",
+   "exists": true,
+   "sha256": "65f1eb5ceebd80dd93edca10c6e2774fa1927bf40cd7baa8f2d73109e9b64767",
+   "format": "teacher_deepseek_v1_sprint05_continued",
+   "basesha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+   "base_ok": true,
+   "layers": 6,
+   "context": 192,
+   "vocab_chars": 682,
+   "merges": 765,
+   "meta_keys": [
+    "seed",
+    "steps",
+    "tag"
+   ],
+   "meta": {
+    "seed": 505,
+    "steps": 600,
+    "tag": "c6"
+   },
+   "embedded_data_hashes": {
+    "train_sha256": null,
+    "val_sha256": null,
+    "replay_sha256": null
+   }
+  },
+  "artifacts/c6_seed606/teacher_deepseek_c6_seed606.pt": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/artifacts/c6_seed606/teacher_deepseek_c6_seed606.pt",
+   "exists": true,
+   "sha256": "67c4a80fcaeb4ca46e20fac2bab20f668e85ea41a05e7e5a04189d60e4ce5949",
+   "format": "teacher_deepseek_v1_sprint05_continued",
+   "basesha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+   "base_ok": true,
+   "layers": 6,
+   "context": 192,
+   "vocab_chars": 682,
+   "merges": 765,
+   "meta_keys": [
+    "batch_size",
+    "lr",
+    "replay_frac",
+    "replay_sha256",
+    "seed",
+    "steps",
+    "tag",
+    "targets",
+    "train_rows",
+    "train_sha256",
+    "val_rows",
+    "val_sha256"
+   ],
+   "meta": {
+    "seed": 606,
+    "steps": 600,
+    "tag": "c6",
+    "batch_size": 16,
+    "lr": 0.0003,
+    "replay_frac": 0.25,
+    "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+    "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+    "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08",
+    "targets": 159272,
+    "train_rows": 9050,
+    "val_rows": 930
+   },
+   "embedded_data_hashes": {
+    "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+    "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+    "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08"
+   }
+  },
+  "artifacts/c6_seed707/teacher_deepseek_c6_seed707.pt": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/artifacts/c6_seed707/teacher_deepseek_c6_seed707.pt",
+   "exists": false
+  },
+  "artifacts/r6_seed505/teacher_deepseek_r6_seed505.pt": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/artifacts/r6_seed505/teacher_deepseek_r6_seed505.pt",
+   "exists": false
+  },
+  "artifacts/c4_seed505/teacher_deepseek_c4_seed505.pt": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/artifacts/c4_seed505/teacher_deepseek_c4_seed505.pt",
+   "exists": false
+  },
+  "artifacts/pilot_lr1e4/teacher_deepseek_pilot1e4_seed9001.pt": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/artifacts/pilot_lr1e4/teacher_deepseek_pilot1e4_seed9001.pt",
+   "exists": true,
+   "sha256": "17c7e11b548a14940dc1d2ee3f7972e44a0bcddcd9e7f93539ef4575307df5ff",
+   "format": "teacher_deepseek_v1_sprint05_continued",
+   "basesha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+   "base_ok": true,
+   "layers": 6,
+   "context": 192,
+   "vocab_chars": 682,
+   "merges": 765,
+   "meta_keys": [
+    "batch_size",
+    "lr",
+    "replay_frac",
+    "replay_sha256",
+    "seed",
+    "steps",
+    "tag",
+    "targets",
+    "train_rows",
+    "train_sha256",
+    "val_rows",
+    "val_sha256"
+   ],
+   "meta": {
+    "seed": 9001,
+    "steps": 400,
+    "tag": "pilot1e4",
+    "batch_size": 16,
+    "lr": 0.0001,
+    "replay_frac": 0.25,
+    "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+    "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+    "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08",
+    "targets": 107215,
+    "train_rows": 9050,
+    "val_rows": 930
+   },
+   "embedded_data_hashes": {
+    "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+    "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+    "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08"
+   }
+  },
+  "artifacts/pilot_lr3e4/teacher_deepseek_pilot3e4_seed9001.pt": {
+   "path": "/root/workspace/summeretto-mini/teacher_deepseek/artifacts/pilot_lr3e4/teacher_deepseek_pilot3e4_seed9001.pt",
+   "exists": true,
+   "sha256": "aa42f3b1e6d291f1c2bf8495e1c231943ef9eff1e6a2788c4bcc2e50b1e5d084",
+   "format": "teacher_deepseek_v1_sprint05_continued",
+   "basesha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+   "base_ok": true,
+   "layers": 6,
+   "context": 192,
+   "vocab_chars": 682,
+   "merges": 765,
+   "meta_keys": [
+    "batch_size",
+    "lr",
+    "replay_frac",
+    "replay_sha256",
+    "seed",
+    "steps",
+    "tag",
+    "targets",
+    "train_rows",
+    "train_sha256",
+    "val_rows",
+    "val_sha256"
+   ],
+   "meta": {
+    "seed": 9001,
+    "steps": 400,
+    "tag": "pilot3e4",
+    "batch_size": 16,
+    "lr": 0.0003,
+    "replay_frac": 0.25,
+    "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+    "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+    "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08",
+    "targets": 107215,
+    "train_rows": 9050,
+    "val_rows": 930
+   },
+   "embedded_data_hashes": {
+    "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+    "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+    "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08"
+   }
+  }
+ },
+ "reproducibility": {
+  "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step600.pt": {
+   "reload_state_dict_bitwise_equal": true,
+   "logits_fingerprint_across_processes": {
+    "equal": true,
+    "values": [
+     "{\"argmax_last\": 52, \"prompt\": \"1\\u52a01\\u7b49\\u4e8e\\u591a\\u5c11?\\nA:\", \"repeat_equal\": true, \"sha256\": \"f8d28c47a895ad713d52900a0ddfec37e9a2012ea16c812e3e78e685b2dee339\"}",
+     "{\"argmax_last\": 52, \"prompt\": \"1\\u52a01\\u7b49\\u4e8e\\u591a\\u5c11?\\nA:\", \"repeat_equal\": true, \"sha256\": \"f8d28c47a895ad713d52900a0ddfec37e9a2012ea16c812e3e78e685b2dee339\"}"
+    ]
+   }
+  },
+  "artifacts/c6_seed606/teacher_deepseek_c6_seed606.pt": {
+   "reload_state_dict_bitwise_equal": true
+  }
+ },
+ "protocol_facts": {
+  "protocol_sha256": "40d71a126f0ee583d9aa82c6c0192190348612ddbfc3efcaadecacbeb695cb89",
+  "protocol_mtime": "1796581105.525221",
+  "training_logs": {
+   "logs_ladder505.log": {
+    "mtime": "1796580490.3092213",
+    "n_lines": 13,
+    "tail": [
+     "STEP 600 loss 3.34 targets 159099 elapsed 682.4",
+     "SAVED teacher_deepseek_c6_seed505_step600.pt",
+     "EXIT:143"
+    ],
+    "mentions_test_jsonl": false,
+    "exit_143": true,
+    "exit_0": false
+   },
+   "logs_c6_606.log": {
+    "mtime": "1796581425.377221",
+    "n_lines": 12,
+    "tail": [
+     "VAL {\"step\": 600, \"lr\": 3.0002124351243185e-05, \"train_loss\": 3.3113198280334473, \"targets\": 159272, \"val\": {\"loss\": 1.4800928547755043, \"token_accuracy\": 0.659796573875803, \"tokens\": 3736, \"n\": 930}, \"elapsed_s\": 1042.51}",
+     "DONE {\"ckpt\": \"artifacts/c6_seed606/teacher_deepseek_c6_seed606.pt\", \"sha256\": \"67c4a80fcaeb4ca46e20fac2bab20f668e85ea41a05e7e5a04189d60e4ce5949\", \"before_val_loss\": 5.7237604149403865, \"after_val_loss\": 1.4800928547755043, \"seconds\": 1156.92}",
+     "EXIT:0"
+    ],
+    "mentions_test_jsonl": false,
+    "exit_143": false,
+    "exit_0": true
+   },
+   "logs_c6_707.log": {
+    "mtime": "1796580705.1972213",
+    "n_lines": 2,
+    "tail": [
+     "START {\"params\": 1235456, \"vocab\": 1706, \"context\": 192, \"layers\": 6, \"train\": 9050, \"val\": 930, \"replay\": {\"enabled\": true, \"file\": \"legacy_replay.jsonl\", \"sha256\": \"4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08\", \"documents\": 265, \"windows\": 887}, \"before_val\": {\"loss\": 5.7237604149403865, \"token_accuracy\": 0.22269807280513917, \"tokens\": 3736, \"n\": 930}}",
+     "STEP 100 loss 3.3958 targets 25792 elapsed 151.5"
+    ],
+    "mentions_test_jsonl": false,
+    "exit_143": false,
+    "exit_0": false
+   },
+   "logs_r6_505.log": {
+    "mtime": "1796580694.8892212",
+    "n_lines": 2,
+    "tail": [
+     "START {\"params\": 1235456, \"vocab\": 1706, \"context\": 192, \"layers\": 6, \"train\": 9050, \"val\": 930, \"replay\": {\"enabled\": true, \"file\": \"legacy_replay.jsonl\", \"sha256\": \"4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08\", \"documents\": 265, \"windows\": 887}, \"before_val\": {\"loss\": 5.7237604149403865, \"token_accuracy\": 0.22269807280513917, \"tokens\": 3736, \"n\": 930}}",
+     "STEP 100 loss 3.905 targets 84577 elapsed 141.8"
+    ],
+    "mentions_test_jsonl": false,
+    "exit_143": false,
+    "exit_0": false
+   },
+   "logs_c4_505.log": {
+    "mtime": "1796580763.4132211",
+    "n_lines": 2,
+    "tail": [
+     "START {\"params\": 904704, \"vocab\": 1706, \"context\": 192, \"layers\": 4, \"train\": 9050, \"val\": 930, \"replay\": {\"enabled\": true, \"file\": \"legacy_replay.jsonl\", \"sha256\": \"4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08\", \"documents\": 265, \"windows\": 887}, \"before_val\": {\"loss\": 5.7137235747670205, \"token_accuracy\": 0.22376873661670235, \"tokens\": 3736, \"n\": 930}}",
+     "STEP 100 loss 3.1854 targets 26708 elapsed 140.2"
+    ],
+    "mentions_test_jsonl": false,
+    "exit_143": false,
+    "exit_0": false
+   }
+  },
+  "lead_eval_script_budgets": {
+   "source": "teacher_deepseek/src/eval_teacher.py",
+   "max_new": "math/logic/zh/code = 8/10/10/24"
+  },
+  "protocol_budgets": "math/logic/zh/code = 10/12/12/32",
+  "lead_results": {
+   "baseline_sprint05_test_subset.json": {
+    "mtime": "1796580884.7332213",
+    "checkpoint": "/root/workspace/work/baseline/sprint06repo/summeretto-mini/checkpoints/sprint05.pt",
+    "checkpoint_sha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+    "limit_per_task": 10,
+    "rows": 160,
+    "overall_exact": 0,
+    "overall_n": 160,
+    "overall_rate": 0.0,
+    "by_domain_exact": {
+     "math": 0,
+     "code": 0,
+     "zh": 0,
+     "logic": 0
+    }
+   },
+   "eval_c6_505_step600_test_subset.json": {
+    "mtime": "1796581032.2052212",
+    "checkpoint": "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step600.pt",
+    "checkpoint_sha256": "65f1eb5ceebd80dd93edca10c6e2774fa1927bf40cd7baa8f2d73109e9b64767",
+    "limit_per_task": 10,
+    "rows": 160,
+    "overall_exact": 36,
+    "overall_n": 160,
+    "overall_rate": 0.225,
+    "by_domain_exact": {
+     "math": 7,
+     "code": 0,
+     "zh": 19,
+     "logic": 10
+    }
+   }
+  }
+ }
+}

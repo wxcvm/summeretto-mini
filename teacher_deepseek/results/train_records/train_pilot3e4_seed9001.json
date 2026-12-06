@@ -1,0 +1,149 @@
+{
+  "scope": "Teacher DeepSeek experimental branch, continued full-parameter training; not a release, not 7B, not 256K",
+  "base": {
+    "path": "/root/workspace/work/baseline/sprint06repo/summeretto-mini/checkpoints/sprint05.pt",
+    "sha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+    "params": 1235456,
+    "context": 192,
+    "layers": 6,
+    "vocab": 1706
+  },
+  "command": [
+    "src/train_teacher.py",
+    "--base",
+    "/root/workspace/work/baseline/sprint06repo/summeretto-mini/checkpoints/sprint05.pt",
+    "--data-dir",
+    "data",
+    "--replay-file",
+    "replay/legacy_replay.jsonl",
+    "--out-dir",
+    "artifacts/pilot_lr3e4",
+    "--seed",
+    "9001",
+    "--steps",
+    "400",
+    "--batch-size",
+    "16",
+    "--lr",
+    "3e-4",
+    "--warmup",
+    "40",
+    "--val-every",
+    "100",
+    "--log-every",
+    "100",
+    "--threads",
+    "2",
+    "--replay-frac",
+    "0.25",
+    "--tag",
+    "pilot3e4"
+  ],
+  "seed": 9001,
+  "steps": 400,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "warmup": 40,
+  "replay": {
+    "enabled": true,
+    "file": "legacy_replay.jsonl",
+    "sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08",
+    "documents": 265,
+    "windows": 887
+  },
+  "data_manifest": {
+    "test_frozen": true,
+    "test_sha256": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+    "generator_sha256": "84c1c9932b80fa9c609ec2b7e5eaa191934c178765f6391c88d66f0eb436b0c2"
+  },
+  "data": {
+    "train_rows": 9050,
+    "val_rows": 930,
+    "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+    "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1"
+  },
+  "before_val": {
+    "loss": 5.7237604149403865,
+    "token_accuracy": 0.22269807280513917,
+    "tokens": 3736,
+    "n": 930
+  },
+  "after_val": {
+    "loss": 1.6882174112046302,
+    "token_accuracy": 0.6362419700214133,
+    "tokens": 3736,
+    "n": 930
+  },
+  "history": [
+    {
+      "step": 100,
+      "lr": 0.0002824980189518864,
+      "train_loss": 3.4494094848632812,
+      "targets": 26413,
+      "val": {
+        "loss": 2.365818190115167,
+        "token_accuracy": 0.5398822269807281,
+        "tokens": 3736,
+        "n": 930
+      },
+      "elapsed_s": 136.32
+    },
+    {
+      "step": 200,
+      "lr": 0.00018960179594143992,
+      "train_loss": 3.64285945892334,
+      "targets": 53475,
+      "val": {
+        "loss": 1.9365354365403953,
+        "token_accuracy": 0.5936830835117773,
+        "tokens": 3736,
+        "n": 930
+      },
+      "elapsed_s": 264.6
+    },
+    {
+      "step": 300,
+      "lr": 7.912944026250185e-05,
+      "train_loss": 3.0074238777160645,
+      "targets": 80228,
+      "val": {
+        "loss": 1.747774163456494,
+        "token_accuracy": 0.6196466809421841,
+        "tokens": 3736,
+        "n": 930
+      },
+      "elapsed_s": 378.9
+    },
+    {
+      "step": 400,
+      "lr": 3.000514038633687e-05,
+      "train_loss": 3.0027472972869873,
+      "targets": 107215,
+      "val": {
+        "loss": 1.6882174112046302,
+        "token_accuracy": 0.6362419700214133,
+        "tokens": 3736,
+        "n": 930
+      },
+      "elapsed_s": 509.43
+    }
+  ],
+  "targets": 107215,
+  "checkpoint": {
+    "file": "teacher_deepseek_pilot3e4_seed9001.pt",
+    "sha256": "aa42f3b1e6d291f1c2bf8495e1c231943ef9eff1e6a2788c4bcc2e50b1e5d084",
+    "size": 5860285
+  },
+  "reload_exact": true,
+  "environment": {
+    "python": "3.12.15",
+    "torch": "2.10.0+cpu",
+    "platform": "Linux-5.10.236-android12-9-o-g72f67a3adb5a-aarch64-with-glibc2.39",
+    "machine": "aarch64",
+    "threads": 2,
+    "git": "47f7a83edb1c34dbbd74ae1f03618cc13678f62f",
+    "git_branch": "teacher/deepseek"
+  },
+  "wall_seconds": 584.12,
+  "peak_rss_mib": 437.7
+}

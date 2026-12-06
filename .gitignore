@@ -7,3 +7,6 @@ outputs/
 *.pt
 *.pth
 *.safetensors
+# teacher_deepseek local-only artifacts (weights are ignored by *.pt above)
+teacher_deepseek/replay/
+teacher_deepseek/artifacts/

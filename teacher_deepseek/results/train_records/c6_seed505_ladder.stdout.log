@@ -1,0 +1,13 @@
+START {"params": 1235456, "vocab": 1706, "context": 192, "layers": 6, "train": 9050, "val": 930, "replay": {"enabled": true, "file": "legacy_replay.jsonl", "sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08", "documents": 265, "windows": 887}, "before_val": {"loss": 5.7237604149403865, "token_accuracy": 0.22269807280513917, "tokens": 3736, "n": 930}}
+STEP 100 loss 3.2304 targets 26708 elapsed 57.7
+SAVED teacher_deepseek_c6_seed505_step100.pt
+STEP 200 loss 3.3929 targets 51995 elapsed 118.3
+VAL {"step": 200, "lr": 0.0002925488162730285, "train_loss": 3.392876148223877, "targets": 51995, "val": {"loss": 1.969337156038468, "token_accuracy": 0.6011777301927195, "tokens": 3736, "n": 930}, "elapsed_s": 207.79}
+STEP 300 loss 3.7015 targets 79075 elapsed 283.3
+SAVED teacher_deepseek_c6_seed505_step300.pt
+STEP 400 loss 3.9147 targets 105510 elapsed 363.8
+VAL {"step": 400, "lr": 0.00024946685107852005, "train_loss": 3.9146695137023926, "targets": 105510, "val": {"loss": 1.5598843700114868, "token_accuracy": 0.6555139186295503, "tokens": 3736, "n": 930}, "elapsed_s": 453.56}
+STEP 500 loss 2.7329 targets 132598 elapsed 550.4
+STEP 600 loss 3.34 targets 159099 elapsed 682.4
+SAVED teacher_deepseek_c6_seed505_step600.pt
+EXIT:143

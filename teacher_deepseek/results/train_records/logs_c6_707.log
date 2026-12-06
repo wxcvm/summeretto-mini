@@ -1,0 +1,2 @@
+START {"params": 1235456, "vocab": 1706, "context": 192, "layers": 6, "train": 9050, "val": 930, "replay": {"enabled": true, "file": "legacy_replay.jsonl", "sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08", "documents": 265, "windows": 887}, "before_val": {"loss": 5.7237604149403865, "token_accuracy": 0.22269807280513917, "tokens": 3736, "n": 930}}
+STEP 100 loss 3.3958 targets 25792 elapsed 151.5

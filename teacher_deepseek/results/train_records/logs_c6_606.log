@@ -1,0 +1,12 @@
+START {"params": 1235456, "vocab": 1706, "context": 192, "layers": 6, "train": 9050, "val": 930, "replay": {"enabled": true, "file": "legacy_replay.jsonl", "sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08", "documents": 265, "windows": 887}, "before_val": {"loss": 5.7237604149403865, "token_accuracy": 0.22269807280513917, "tokens": 3736, "n": 930}}
+STEP 100 loss 3.2698 targets 25921 elapsed 127.3
+STEP 200 loss 3.1721 targets 52304 elapsed 231.3
+VAL {"step": 200, "lr": 0.00024976191432235907, "train_loss": 3.1721277236938477, "targets": 52304, "val": {"loss": 1.9272550561443387, "token_accuracy": 0.5952890792291221, "tokens": 3736, "n": 930}, "elapsed_s": 471.2}
+STEP 300 loss 2.8627 targets 79330 elapsed 644.6
+STEP 400 loss 2.7985 targets 105467 elapsed 725.4
+VAL {"step": 400, "lr": 0.00010710896053794422, "train_loss": 2.7984907627105713, "targets": 105467, "val": {"loss": 1.5667074027868104, "token_accuracy": 0.6520342612419701, "tokens": 3736, "n": 930}, "elapsed_s": 808.25}
+STEP 500 loss 2.2348 targets 132046 elapsed 885.0
+STEP 600 loss 3.3113 targets 159272 elapsed 962.7
+VAL {"step": 600, "lr": 3.0002124351243185e-05, "train_loss": 3.3113198280334473, "targets": 159272, "val": {"loss": 1.4800928547755043, "token_accuracy": 0.659796573875803, "tokens": 3736, "n": 930}, "elapsed_s": 1042.51}
+DONE {"ckpt": "artifacts/c6_seed606/teacher_deepseek_c6_seed606.pt", "sha256": "67c4a80fcaeb4ca46e20fac2bab20f668e85ea41a05e7e5a04189d60e4ce5949", "before_val_loss": 5.7237604149403865, "after_val_loss": 1.4800928547755043, "seconds": 1156.92}
+EXIT:0

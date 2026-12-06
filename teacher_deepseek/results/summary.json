@@ -1,0 +1,371 @@
+{
+  "training": [
+    {
+      "record": "artifacts/c6_seed606/train_c6_seed606.json",
+      "seed": 606,
+      "steps": 600,
+      "tag": "src/train_teacher.py",
+      "base_sha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+      "checkpoint_sha256": "67c4a80fcaeb4ca46e20fac2bab20f668e85ea41a05e7e5a04189d60e4ce5949",
+      "before_val_loss": 5.7237604149403865,
+      "after_val_loss": 1.4800928547755043,
+      "after_val_acc": 0.659796573875803,
+      "targets": 159272,
+      "wall_seconds": 1156.92,
+      "peak_rss_mib": 416.2,
+      "reload_exact": true,
+      "history": [
+        [
+          200,
+          1.9273
+        ],
+        [
+          400,
+          1.5667
+        ],
+        [
+          600,
+          1.4801
+        ]
+      ]
+    },
+    {
+      "record": "artifacts/pilot_lr1e4/train_pilot1e4_seed9001.json",
+      "seed": 9001,
+      "steps": 400,
+      "tag": "src/train_teacher.py",
+      "base_sha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+      "checkpoint_sha256": "17c7e11b548a14940dc1d2ee3f7972e44a0bcddcd9e7f93539ef4575307df5ff",
+      "before_val_loss": 5.7237604149403865,
+      "after_val_loss": 2.329375647375364,
+      "after_val_acc": 0.5596895074946466,
+      "targets": 107215,
+      "wall_seconds": 371.0,
+      "peak_rss_mib": 433.3,
+      "reload_exact": true,
+      "history": [
+        [
+          100,
+          2.9034
+        ],
+        [
+          200,
+          2.5388
+        ],
+        [
+          300,
+          2.3803
+        ],
+        [
+          400,
+          2.3294
+        ]
+      ]
+    },
+    {
+      "record": "artifacts/pilot_lr3e4/train_pilot3e4_seed9001.json",
+      "seed": 9001,
+      "steps": 400,
+      "tag": "src/train_teacher.py",
+      "base_sha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+      "checkpoint_sha256": "aa42f3b1e6d291f1c2bf8495e1c231943ef9eff1e6a2788c4bcc2e50b1e5d084",
+      "before_val_loss": 5.7237604149403865,
+      "after_val_loss": 1.6882174112046302,
+      "after_val_acc": 0.6362419700214133,
+      "targets": 107215,
+      "wall_seconds": 584.12,
+      "peak_rss_mib": 437.7,
+      "reload_exact": true,
+      "history": [
+        [
+          100,
+          2.3658
+        ],
+        [
+          200,
+          1.9365
+        ],
+        [
+          300,
+          1.7478
+        ],
+        [
+          400,
+          1.6882
+        ]
+      ]
+    }
+  ],
+  "evaluation": [
+    {
+      "record": "results/eval_base_sprint05_test_subset.json",
+      "checkpoint": "/root/workspace/work/baseline/sprint06repo/summeretto-mini/checkpoints/sprint05.pt",
+      "checkpoint_sha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+      "rows": 160,
+      "data_sha256": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+      "overall": {
+        "n": 160,
+        "exact": 0,
+        "tokens": 605,
+        "empty": 80,
+        "valid_utf8": 160,
+        "syntax": 5,
+        "ast_exact": 0,
+        "code_n": 10,
+        "exact_rate": 0.0,
+        "syntax_rate": 0.5,
+        "ast_exact_rate": 0.0
+      },
+      "by_domain": {
+        "math": {
+          "n": 60,
+          "exact": 0,
+          "syntax": 0,
+          "ast_exact": 0,
+          "code_n": 0,
+          "exact_rate": 0.0,
+          "syntax_rate": null,
+          "ast_exact_rate": null
+        },
+        "code": {
+          "n": 20,
+          "exact": 0,
+          "syntax": 5,
+          "ast_exact": 0,
+          "code_n": 10,
+          "exact_rate": 0.0,
+          "syntax_rate": 0.5,
+          "ast_exact_rate": 0.0
+        },
+        "zh": {
+          "n": 40,
+          "exact": 0,
+          "syntax": 0,
+          "ast_exact": 0,
+          "code_n": 0,
+          "exact_rate": 0.0,
+          "syntax_rate": null,
+          "ast_exact_rate": null
+        },
+        "logic": {
+          "n": 40,
+          "exact": 0,
+          "syntax": 0,
+          "ast_exact": 0,
+          "code_n": 0,
+          "exact_rate": 0.0,
+          "syntax_rate": null,
+          "ast_exact_rate": null
+        }
+      },
+      "per_task_exact": {
+        "math.add": 0,
+        "math.sub": 0,
+        "math.mul": 0,
+        "math.cmp": 0,
+        "math.missing": 0,
+        "math.mixed": 0,
+        "code.complete": 0,
+        "code.eval": 0,
+        "zh.reading": 0,
+        "zh.synonym": 0,
+        "zh.antonym": 0,
+        "zh.senttype": 0,
+        "logic.seq": 0,
+        "logic.syllogism": 0,
+        "logic.transitive": 0,
+        "logic.rank": 0
+      },
+      "generation_seconds": 353.99
+    },
+    {
+      "record": "results/eval_c6_505_step600_test_subset.json",
+      "checkpoint": "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step600.pt",
+      "checkpoint_sha256": "65f1eb5ceebd80dd93edca10c6e2774fa1927bf40cd7baa8f2d73109e9b64767",
+      "rows": 160,
+      "data_sha256": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+      "overall": {
+        "n": 160,
+        "exact": 36,
+        "tokens": 375,
+        "empty": 2,
+        "valid_utf8": 160,
+        "syntax": 6,
+        "ast_exact": 0,
+        "code_n": 10,
+        "exact_rate": 0.225,
+        "syntax_rate": 0.6,
+        "ast_exact_rate": 0.0
+      },
+      "by_domain": {
+        "math": {
+          "n": 60,
+          "exact": 7,
+          "syntax": 0,
+          "ast_exact": 0,
+          "code_n": 0,
+          "exact_rate": 0.11666666666666667,
+          "syntax_rate": null,
+          "ast_exact_rate": null
+        },
+        "code": {
+          "n": 20,
+          "exact": 0,
+          "syntax": 6,
+          "ast_exact": 0,
+          "code_n": 10,
+          "exact_rate": 0.0,
+          "syntax_rate": 0.6,
+          "ast_exact_rate": 0.0
+        },
+        "zh": {
+          "n": 40,
+          "exact": 19,
+          "syntax": 0,
+          "ast_exact": 0,
+          "code_n": 0,
+          "exact_rate": 0.475,
+          "syntax_rate": null,
+          "ast_exact_rate": null
+        },
+        "logic": {
+          "n": 40,
+          "exact": 10,
+          "syntax": 0,
+          "ast_exact": 0,
+          "code_n": 0,
+          "exact_rate": 0.25,
+          "syntax_rate": null,
+          "ast_exact_rate": null
+        }
+      },
+      "per_task_exact": {
+        "math.add": 0,
+        "math.sub": 0,
+        "math.mul": 0,
+        "math.cmp": 6,
+        "math.missing": 1,
+        "math.mixed": 0,
+        "code.complete": 0,
+        "code.eval": 0,
+        "zh.reading": 2,
+        "zh.synonym": 7,
+        "zh.antonym": 4,
+        "zh.senttype": 6,
+        "logic.seq": 0,
+        "logic.syllogism": 4,
+        "logic.transitive": 6,
+        "logic.rank": 0
+      },
+      "generation_seconds": 121.98
+    },
+    {
+      "record": "results/eval_c6_606_test_subset.json",
+      "checkpoint": "artifacts/c6_seed606/teacher_deepseek_c6_seed606.pt",
+      "checkpoint_sha256": "67c4a80fcaeb4ca46e20fac2bab20f668e85ea41a05e7e5a04189d60e4ce5949",
+      "rows": 160,
+      "data_sha256": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+      "overall": {
+        "n": 160,
+        "exact": 31,
+        "tokens": 383,
+        "empty": 3,
+        "valid_utf8": 160,
+        "syntax": 3,
+        "ast_exact": 0,
+        "code_n": 10,
+        "exact_rate": 0.19375,
+        "syntax_rate": 0.3,
+        "ast_exact_rate": 0.0
+      },
+      "by_domain": {
+        "math": {
+          "n": 60,
+          "exact": 6,
+          "syntax": 0,
+          "ast_exact": 0,
+          "code_n": 0,
+          "exact_rate": 0.1,
+          "syntax_rate": null,
+          "ast_exact_rate": null
+        },
+        "code": {
+          "n": 20,
+          "exact": 0,
+          "syntax": 3,
+          "ast_exact": 0,
+          "code_n": 10,
+          "exact_rate": 0.0,
+          "syntax_rate": 0.3,
+          "ast_exact_rate": 0.0
+        },
+        "zh": {
+          "n": 40,
+          "exact": 16,
+          "syntax": 0,
+          "ast_exact": 0,
+          "code_n": 0,
+          "exact_rate": 0.4,
+          "syntax_rate": null,
+          "ast_exact_rate": null
+        },
+        "logic": {
+          "n": 40,
+          "exact": 9,
+          "syntax": 0,
+          "ast_exact": 0,
+          "code_n": 0,
+          "exact_rate": 0.225,
+          "syntax_rate": null,
+          "ast_exact_rate": null
+        }
+      },
+      "per_task_exact": {
+        "math.add": 0,
+        "math.sub": 0,
+        "math.mul": 0,
+        "math.cmp": 6,
+        "math.missing": 0,
+        "math.mixed": 0,
+        "code.complete": 0,
+        "code.eval": 0,
+        "zh.reading": 2,
+        "zh.synonym": 7,
+        "zh.antonym": 4,
+        "zh.senttype": 3,
+        "logic.seq": 0,
+        "logic.syllogism": 4,
+        "logic.transitive": 5,
+        "logic.rank": 0
+      },
+      "generation_seconds": 151.7
+    }
+  ],
+  "generated_by": "src/summarize_results.py",
+  "validation": [
+    {
+      "record": "results/val_c6_505_step600.json",
+      "checkpoint": "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step600.pt",
+      "rows": 80,
+      "overall": {
+        "n": 80,
+        "exact": 18,
+        "tokens": 196,
+        "empty": 0,
+        "valid_utf8": 80,
+        "syntax": 3,
+        "ast_exact": 0,
+        "code_n": 5,
+        "exact_rate": 0.225,
+        "syntax_rate": 0.6,
+        "ast_exact_rate": 0.0
+      },
+      "by_domain": {
+        "math": 0.03333333333333333,
+        "code": 0.0,
+        "zh": 0.55,
+        "logic": 0.3
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+START {"params": 1235456, "vocab": 1706, "context": 192, "layers": 6, "train": 9050, "val": 930, "replay": {"enabled": true, "file": "legacy_replay.jsonl", "sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08", "documents": 265, "windows": 887}, "before_val": {"loss": 5.7237604149403865, "token_accuracy": 0.22269807280513917, "tokens": 3736, "n": 930}}
+STEP 100 loss 3.4494 targets 26413 elapsed 68.9
+VAL {"step": 100, "lr": 0.0002824980189518864, "train_loss": 3.4494094848632812, "targets": 26413, "val": {"loss": 2.365818190115167, "token_accuracy": 0.5398822269807281, "tokens": 3736, "n": 930}, "elapsed_s": 136.32}
+STEP 200 loss 3.6429 targets 53475 elapsed 202.2
+VAL {"step": 200, "lr": 0.00018960179594143992, "train_loss": 3.64285945892334, "targets": 53475, "val": {"loss": 1.9365354365403953, "token_accuracy": 0.5936830835117773, "tokens": 3736, "n": 930}, "elapsed_s": 264.6}
+STEP 300 loss 3.0074 targets 80228 elapsed 318.8
+VAL {"step": 300, "lr": 7.912944026250185e-05, "train_loss": 3.0074238777160645, "targets": 80228, "val": {"loss": 1.747774163456494, "token_accuracy": 0.6196466809421841, "tokens": 3736, "n": 930}, "elapsed_s": 378.9}
+STEP 400 loss 3.0027 targets 107215 elapsed 443.2
+VAL {"step": 400, "lr": 3.000514038633687e-05, "train_loss": 3.0027472972869873, "targets": 107215, "val": {"loss": 1.6882174112046302, "token_accuracy": 0.6362419700214133, "tokens": 3736, "n": 930}, "elapsed_s": 509.43}
+DONE {"ckpt": "artifacts/pilot_lr3e4/teacher_deepseek_pilot3e4_seed9001.pt", "sha256": "aa42f3b1e6d291f1c2bf8495e1c231943ef9eff1e6a2788c4bcc2e50b1e5d084", "before_val_loss": 5.7237604149403865, "after_val_loss": 1.6882174112046302, "seconds": 584.12}
+EXIT:0

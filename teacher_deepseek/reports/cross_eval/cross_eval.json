@@ -1,0 +1,1439 @@
+{
+ "scope": "independent cross-evaluation of teacher/deepseek handoff",
+ "evaluator": "cross-evaluator, independent implementation",
+ "protocol": "teacher_deepseek/PROTOCOL.md (incl. section 9 amendments)",
+ "lead_comparison": {
+  "base_sprint05": {
+   "mine_overall": {
+    "n": 160,
+    "exact": 0,
+    "exact_rate": 0.0,
+    "exact_rate_lead_budget": 0.0,
+    "tokens": 679,
+    "empty": 80,
+    "syntax": 5,
+    "ast_exact": 0,
+    "code_n": 10
+   },
+   "lead_overall": {
+    "n": 160,
+    "exact": 0,
+    "exact_rate": 0.0,
+    "tokens": 605,
+    "empty": 80,
+    "syntax": 5,
+    "ast_exact": 0,
+    "code_n": 10
+   },
+   "mine_by_domain": {
+    "math": {
+     "n": 60,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "code": {
+     "n": 20,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 5,
+     "ast_exact": 0,
+     "code_n": 10
+    },
+    "zh": {
+     "n": 40,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "logic": {
+     "n": 40,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    }
+   },
+   "lead_by_domain": {
+    "math": {
+     "n": 60,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "code": {
+     "n": 20,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 5,
+     "ast_exact": 0,
+     "code_n": 10
+    },
+    "zh": {
+     "n": 40,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "logic": {
+     "n": 40,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    }
+   },
+   "per_task": {
+    "math.add": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.sub": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.mul": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.cmp": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.missing": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.mixed": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "code.complete": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "code.eval": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "zh.reading": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "zh.synonym": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "zh.antonym": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "zh.senttype": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "logic.seq": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "logic.syllogism": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "logic.transitive": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "logic.rank": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    }
+   },
+   "max_abs_diff_per_task": 0,
+   "tasks_with_diff_gt2": [],
+   "same_checkpoint_sha": true,
+   "mine_code": {
+    "syntax": 5,
+    "code_n": 10,
+    "ast_exact": 0,
+    "syntax_rate": 0.5,
+    "ast_exact_rate": 0.0
+   },
+   "lead_code": {
+    "syntax": 5,
+    "code_n": 10,
+    "ast_exact": 0
+   },
+   "mine_test_data": {
+    "path": "/root/workspace/summeretto-mini/teacher_deepseek/data/test.jsonl",
+    "sha256": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+    "rows_total": 1380,
+    "rows_evaluated": 160,
+    "per_task": 10
+   },
+   "lead_limits": {
+    "limit_per_task": 10
+   }
+  },
+  "c6_505_step600": {
+   "mine_overall": {
+    "n": 160,
+    "exact": 36,
+    "exact_rate": 0.225,
+    "exact_rate_lead_budget": 0.225,
+    "tokens": 375,
+    "empty": 2,
+    "syntax": 6,
+    "ast_exact": 0,
+    "code_n": 10
+   },
+   "lead_overall": {
+    "n": 160,
+    "exact": 36,
+    "exact_rate": 0.225,
+    "tokens": 375,
+    "empty": 2,
+    "syntax": 6,
+    "ast_exact": 0,
+    "code_n": 10
+   },
+   "mine_by_domain": {
+    "math": {
+     "n": 60,
+     "exact": 7,
+     "exact_rate": 0.11666666666666667,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "code": {
+     "n": 20,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 6,
+     "ast_exact": 0,
+     "code_n": 10
+    },
+    "zh": {
+     "n": 40,
+     "exact": 19,
+     "exact_rate": 0.475,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "logic": {
+     "n": 40,
+     "exact": 10,
+     "exact_rate": 0.25,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    }
+   },
+   "lead_by_domain": {
+    "math": {
+     "n": 60,
+     "exact": 7,
+     "exact_rate": 0.11666666666666667,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "code": {
+     "n": 20,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 6,
+     "ast_exact": 0,
+     "code_n": 10
+    },
+    "zh": {
+     "n": 40,
+     "exact": 19,
+     "exact_rate": 0.475,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "logic": {
+     "n": 40,
+     "exact": 10,
+     "exact_rate": 0.25,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    }
+   },
+   "per_task": {
+    "math.add": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.sub": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.mul": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.cmp": {
+     "mine": 6,
+     "lead": 6,
+     "diff": 0
+    },
+    "math.missing": {
+     "mine": 1,
+     "lead": 1,
+     "diff": 0
+    },
+    "math.mixed": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "code.complete": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "code.eval": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "zh.reading": {
+     "mine": 2,
+     "lead": 2,
+     "diff": 0
+    },
+    "zh.synonym": {
+     "mine": 7,
+     "lead": 7,
+     "diff": 0
+    },
+    "zh.antonym": {
+     "mine": 4,
+     "lead": 4,
+     "diff": 0
+    },
+    "zh.senttype": {
+     "mine": 6,
+     "lead": 6,
+     "diff": 0
+    },
+    "logic.seq": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "logic.syllogism": {
+     "mine": 4,
+     "lead": 4,
+     "diff": 0
+    },
+    "logic.transitive": {
+     "mine": 6,
+     "lead": 6,
+     "diff": 0
+    },
+    "logic.rank": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    }
+   },
+   "max_abs_diff_per_task": 0,
+   "tasks_with_diff_gt2": [],
+   "same_checkpoint_sha": true,
+   "mine_code": {
+    "syntax": 6,
+    "code_n": 10,
+    "ast_exact": 0,
+    "syntax_rate": 0.6,
+    "ast_exact_rate": 0.0
+   },
+   "lead_code": {
+    "syntax": 6,
+    "code_n": 10,
+    "ast_exact": 0
+   },
+   "mine_test_data": {
+    "path": "/root/workspace/summeretto-mini/teacher_deepseek/data/test.jsonl",
+    "sha256": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+    "rows_total": 1380,
+    "rows_evaluated": 160,
+    "per_task": 10
+   },
+   "lead_limits": {
+    "limit_per_task": 10
+   }
+  },
+  "c6_606": {
+   "mine_overall": {
+    "n": 160,
+    "exact": 31,
+    "exact_rate": 0.19375,
+    "exact_rate_lead_budget": 0.19375,
+    "tokens": 385,
+    "empty": 3,
+    "syntax": 3,
+    "ast_exact": 0,
+    "code_n": 10
+   },
+   "lead_overall": {
+    "n": 160,
+    "exact": 31,
+    "exact_rate": 0.19375,
+    "tokens": 383,
+    "empty": 3,
+    "syntax": 3,
+    "ast_exact": 0,
+    "code_n": 10
+   },
+   "mine_by_domain": {
+    "math": {
+     "n": 60,
+     "exact": 6,
+     "exact_rate": 0.1,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "code": {
+     "n": 20,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 3,
+     "ast_exact": 0,
+     "code_n": 10
+    },
+    "zh": {
+     "n": 40,
+     "exact": 16,
+     "exact_rate": 0.4,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "logic": {
+     "n": 40,
+     "exact": 9,
+     "exact_rate": 0.225,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    }
+   },
+   "lead_by_domain": {
+    "math": {
+     "n": 60,
+     "exact": 6,
+     "exact_rate": 0.1,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "code": {
+     "n": 20,
+     "exact": 0,
+     "exact_rate": 0.0,
+     "syntax": 3,
+     "ast_exact": 0,
+     "code_n": 10
+    },
+    "zh": {
+     "n": 40,
+     "exact": 16,
+     "exact_rate": 0.4,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    },
+    "logic": {
+     "n": 40,
+     "exact": 9,
+     "exact_rate": 0.225,
+     "syntax": 0,
+     "ast_exact": 0,
+     "code_n": 0
+    }
+   },
+   "per_task": {
+    "math.add": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.sub": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.mul": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.cmp": {
+     "mine": 6,
+     "lead": 6,
+     "diff": 0
+    },
+    "math.missing": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "math.mixed": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "code.complete": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "code.eval": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "zh.reading": {
+     "mine": 2,
+     "lead": 2,
+     "diff": 0
+    },
+    "zh.synonym": {
+     "mine": 7,
+     "lead": 7,
+     "diff": 0
+    },
+    "zh.antonym": {
+     "mine": 4,
+     "lead": 4,
+     "diff": 0
+    },
+    "zh.senttype": {
+     "mine": 3,
+     "lead": 3,
+     "diff": 0
+    },
+    "logic.seq": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    },
+    "logic.syllogism": {
+     "mine": 4,
+     "lead": 4,
+     "diff": 0
+    },
+    "logic.transitive": {
+     "mine": 5,
+     "lead": 5,
+     "diff": 0
+    },
+    "logic.rank": {
+     "mine": 0,
+     "lead": 0,
+     "diff": 0
+    }
+   },
+   "max_abs_diff_per_task": 0,
+   "tasks_with_diff_gt2": [],
+   "same_checkpoint_sha": true,
+   "mine_code": {
+    "syntax": 3,
+    "code_n": 10,
+    "ast_exact": 0,
+    "syntax_rate": 0.3,
+    "ast_exact_rate": 0.0
+   },
+   "lead_code": {
+    "syntax": 3,
+    "code_n": 10,
+    "ast_exact": 0
+   },
+   "mine_test_data": {
+    "path": "/root/workspace/summeretto-mini/teacher_deepseek/data/test.jsonl",
+    "sha256": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+    "rows_total": 1380,
+    "rows_evaluated": 160,
+    "per_task": 10
+   },
+   "lead_limits": {
+    "limit_per_task": 10
+   }
+  }
+ },
+ "lead_606_reference": {
+  "per_task": {
+   "math.add": {
+    "n": 10,
+    "exact": 0,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 34,
+    "empty": 0
+   },
+   "math.sub": {
+    "n": 10,
+    "exact": 0,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 18,
+    "empty": 0
+   },
+   "math.mul": {
+    "n": 10,
+    "exact": 0,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 27,
+    "empty": 0
+   },
+   "math.cmp": {
+    "n": 10,
+    "exact": 6,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 10,
+    "empty": 0
+   },
+   "math.missing": {
+    "n": 10,
+    "exact": 0,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 19,
+    "empty": 0
+   },
+   "math.mixed": {
+    "n": 10,
+    "exact": 0,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 19,
+    "empty": 0
+   },
+   "code.complete": {
+    "n": 10,
+    "exact": 0,
+    "syntax": 3,
+    "ast_exact": 0,
+    "code_n": 10,
+    "tokens": 142,
+    "empty": 0
+   },
+   "code.eval": {
+    "n": 10,
+    "exact": 0,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 10,
+    "empty": 3
+   },
+   "zh.reading": {
+    "n": 10,
+    "exact": 2,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 12,
+    "empty": 0
+   },
+   "zh.synonym": {
+    "n": 10,
+    "exact": 7,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 10,
+    "empty": 0
+   },
+   "zh.antonym": {
+    "n": 10,
+    "exact": 4,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 10,
+    "empty": 0
+   },
+   "zh.senttype": {
+    "n": 10,
+    "exact": 3,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 12,
+    "empty": 0
+   },
+   "logic.seq": {
+    "n": 10,
+    "exact": 0,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 13,
+    "empty": 0
+   },
+   "logic.syllogism": {
+    "n": 10,
+    "exact": 4,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 10,
+    "empty": 0
+   },
+   "logic.transitive": {
+    "n": 10,
+    "exact": 5,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 10,
+    "empty": 0
+   },
+   "logic.rank": {
+    "n": 10,
+    "exact": 0,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0,
+    "tokens": 27,
+    "empty": 0
+   }
+  },
+  "by_domain": {
+   "math": {
+    "n": 60,
+    "exact": 6,
+    "exact_rate": 0.1,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0
+   },
+   "code": {
+    "n": 20,
+    "exact": 0,
+    "exact_rate": 0.0,
+    "syntax": 3,
+    "ast_exact": 0,
+    "code_n": 10
+   },
+   "zh": {
+    "n": 40,
+    "exact": 16,
+    "exact_rate": 0.4,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0
+   },
+   "logic": {
+    "n": 40,
+    "exact": 9,
+    "exact_rate": 0.225,
+    "syntax": 0,
+    "ast_exact": 0,
+    "code_n": 0
+   }
+  },
+  "overall": {
+   "n": 160,
+   "exact": 31,
+   "exact_rate": 0.19375,
+   "tokens": 383,
+   "empty": 3,
+   "syntax": 3,
+   "ast_exact": 0,
+   "code_n": 10
+  },
+  "checkpoint_sha256": "67c4a80fcaeb4ca46e20fac2bab20f668e85ea41a05e7e5a04189d60e4ce5949",
+  "limits": {
+   "limit_per_task": 10
+  }
+ },
+ "acceptance": {
+  "protocol_rules": {
+   "1_mean_c6_overall_rate_gt_base": {
+    "base": 0.0,
+    "c6": 0.225,
+    "pass": true
+   },
+   "2_at_least_2_of_3_seeds_ge_base": {
+    "base_exact": 0,
+    "seeds": [
+     {
+      "arm": "c6_505_step600",
+      "overall_exact": 36,
+      "n": 160,
+      "source": "independent cross-eval (this report)"
+     },
+     {
+      "arm": "c6_606",
+      "overall_exact": 31,
+      "n": 160,
+      "source": "independent cross-eval (this report)"
+     }
+    ],
+    "evaluated_seeds": 2,
+    "pass": true
+   },
+   "3_no_domain_drop_gt_2pp": {
+    "domains": {
+     "math": {
+      "base": 0.0,
+      "c6": 0.11666666666666667,
+      "drop_pp": -11.666666666666666,
+      "pass": true
+     },
+     "code": {
+      "base": 0.0,
+      "c6": 0.0,
+      "drop_pp": 0.0,
+      "pass": true
+     },
+     "zh": {
+      "base": 0.0,
+      "c6": 0.475,
+      "drop_pp": -47.5,
+      "pass": true
+     },
+     "logic": {
+      "base": 0.0,
+      "c6": 0.25,
+      "drop_pp": -25.0,
+      "pass": true
+     }
+    },
+    "pass": true
+   }
+  },
+  "status": "passed_subset",
+  "scope": "protocol §7 rules applied to the 160-row stratified subset",
+  "note": "2 of the planned 3 seeds exist (707 aborted); both evaluated seeds beat base 0/160. R6 replay-only and C4 capacity controls are absent, so attribution to the curriculum is unproven.",
+  "passed": true
+ },
+ "independent_results": {
+  "base_sprint05_subset10": {
+   "checkpoint_sha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+   "format": "mini_v50_sprint05_expanded6",
+   "ckpt_meta": null,
+   "basesha256": null,
+   "model_parameters": 1235456,
+   "layers": 6,
+   "context": 192,
+   "rows": 160,
+   "exact": 0,
+   "exact_rate": 0.0,
+   "exact_rate_lead_budget": 0.0,
+   "tokens": 679,
+   "empty": 80,
+   "syntax": 5,
+   "code_n": 10,
+   "ast_exact": 0,
+   "valid_utf8": 160,
+   "by_domain": {
+    "math": {
+     "n": 60,
+     "exact": 0,
+     "exact_rate": 0.0
+    },
+    "code": {
+     "n": 20,
+     "exact": 0,
+     "exact_rate": 0.0
+    },
+    "zh": {
+     "n": 40,
+     "exact": 0,
+     "exact_rate": 0.0
+    },
+    "logic": {
+     "n": 40,
+     "exact": 0,
+     "exact_rate": 0.0
+    }
+   },
+   "per_task_exact": {
+    "math.add": 0,
+    "math.sub": 0,
+    "math.mul": 0,
+    "math.cmp": 0,
+    "math.missing": 0,
+    "math.mixed": 0,
+    "code.complete": 0,
+    "code.eval": 0,
+    "zh.reading": 0,
+    "zh.synonym": 0,
+    "zh.antonym": 0,
+    "zh.senttype": 0,
+    "logic.seq": 0,
+    "logic.syllogism": 0,
+    "logic.transitive": 0,
+    "logic.rank": 0
+   }
+  },
+  "c6_505_step600_subset10": {
+   "checkpoint_sha256": "65f1eb5ceebd80dd93edca10c6e2774fa1927bf40cd7baa8f2d73109e9b64767",
+   "format": "teacher_deepseek_v1_sprint05_continued",
+   "ckpt_meta": {
+    "seed": 505,
+    "steps": 600,
+    "tag": "c6"
+   },
+   "basesha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+   "model_parameters": 1235456,
+   "layers": 6,
+   "context": 192,
+   "rows": 160,
+   "exact": 36,
+   "exact_rate": 0.225,
+   "exact_rate_lead_budget": 0.225,
+   "tokens": 375,
+   "empty": 2,
+   "syntax": 6,
+   "code_n": 10,
+   "ast_exact": 0,
+   "valid_utf8": 160,
+   "by_domain": {
+    "math": {
+     "n": 60,
+     "exact": 7,
+     "exact_rate": 0.11666666666666667
+    },
+    "code": {
+     "n": 20,
+     "exact": 0,
+     "exact_rate": 0.0
+    },
+    "zh": {
+     "n": 40,
+     "exact": 19,
+     "exact_rate": 0.475
+    },
+    "logic": {
+     "n": 40,
+     "exact": 10,
+     "exact_rate": 0.25
+    }
+   },
+   "per_task_exact": {
+    "math.add": 0,
+    "math.sub": 0,
+    "math.mul": 0,
+    "math.cmp": 6,
+    "math.missing": 1,
+    "math.mixed": 0,
+    "code.complete": 0,
+    "code.eval": 0,
+    "zh.reading": 2,
+    "zh.synonym": 7,
+    "zh.antonym": 4,
+    "zh.senttype": 6,
+    "logic.seq": 0,
+    "logic.syllogism": 4,
+    "logic.transitive": 6,
+    "logic.rank": 0
+   }
+  },
+  "c6_606_subset10": {
+   "checkpoint_sha256": "67c4a80fcaeb4ca46e20fac2bab20f668e85ea41a05e7e5a04189d60e4ce5949",
+   "format": "teacher_deepseek_v1_sprint05_continued",
+   "ckpt_meta": {
+    "seed": 606,
+    "steps": 600,
+    "tag": "c6",
+    "batch_size": 16,
+    "lr": 0.0003,
+    "replay_frac": 0.25,
+    "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+    "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+    "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08",
+    "targets": 159272,
+    "train_rows": 9050,
+    "val_rows": 930
+   },
+   "basesha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+   "model_parameters": 1235456,
+   "layers": 6,
+   "context": 192,
+   "rows": 160,
+   "exact": 31,
+   "exact_rate": 0.19375,
+   "exact_rate_lead_budget": 0.19375,
+   "tokens": 385,
+   "empty": 3,
+   "syntax": 3,
+   "code_n": 10,
+   "ast_exact": 0,
+   "valid_utf8": 160,
+   "by_domain": {
+    "math": {
+     "n": 60,
+     "exact": 6,
+     "exact_rate": 0.1
+    },
+    "code": {
+     "n": 20,
+     "exact": 0,
+     "exact_rate": 0.0
+    },
+    "zh": {
+     "n": 40,
+     "exact": 16,
+     "exact_rate": 0.4
+    },
+    "logic": {
+     "n": 40,
+     "exact": 9,
+     "exact_rate": 0.225
+    }
+   },
+   "per_task_exact": {
+    "math.add": 0,
+    "math.sub": 0,
+    "math.mul": 0,
+    "math.cmp": 6,
+    "math.missing": 0,
+    "math.mixed": 0,
+    "code.complete": 0,
+    "code.eval": 0,
+    "zh.reading": 2,
+    "zh.synonym": 7,
+    "zh.antonym": 4,
+    "zh.senttype": 3,
+    "logic.seq": 0,
+    "logic.syllogism": 4,
+    "logic.transitive": 5,
+    "logic.rank": 0
+   }
+  }
+ },
+ "sample": {
+  "data": "teacher_deepseek/data/test.jsonl",
+  "sha256_expected": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548",
+  "rows": 160,
+  "rule": "first 10 rows of every task, file order (same as Lead subset)",
+  "budgets_protocol": {
+   "math": 10,
+   "logic": 12,
+   "zh": 12,
+   "code": 32
+  },
+  "budgets_lead": {
+   "math": 8,
+   "logic": 10,
+   "zh": 10,
+   "code": 24
+  },
+  "budget_effect": "none on exact counts (exact_lead_budget == exact for all arms)"
+ },
+ "integrity": {
+  "hashes_ok": true,
+  "hashes": {
+   "data/test.jsonl": {
+    "ok": true,
+    "actual": "7f9ea02df8030bf70cd723dbcd31fa3c2c8d088e3e5acfb92919b6f1d843b548"
+   },
+   "data/val.jsonl": {
+    "ok": true,
+    "actual": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1"
+   },
+   "data/train.jsonl": {
+    "ok": true,
+    "actual": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977"
+   },
+   "replay/legacy_replay.jsonl": {
+    "ok": true,
+    "actual": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08"
+   },
+   "baseline_sprint05.pt": {
+    "ok": true,
+    "actual": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21"
+   }
+  },
+  "leakage": {
+   "exact_prompt_target_overlap": 0,
+   "train_prompt_equals_test_prompt": 0,
+   "id_overlap": 0,
+   "test_prompt_substring_of_train_file": 0,
+   "test_prompt_in_replay_text": 0,
+   "test_val_exact_overlap": 0,
+   "test_rows_with_20char_shingle_in_sampled_train": 524,
+   "distinct_test_targets": 362,
+   "note": "exact rendered text (prompt+target) overlap is the leakage criterion; target equality counts are coincidence among a tiny closed answer set, and 20-char shingles are shared template phrasing (e.g. same task template), not instance reuse"
+  },
+  "test_answer_recompute": {
+   "math_bad": 0,
+   "math_examples": [],
+   "code_complete_bad": 0,
+   "code_examples": [],
+   "code_eval_bad": 0,
+   "eval_examples": [],
+   "logic_meta_answer_mismatch": 0,
+   "logic_examples": []
+  },
+  "checkpoint_provenance": {
+   "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step100.pt": {
+    "exists": true,
+    "sha256": "ea72d61886390afed928d01092dadb3f7632164556b0a8429ce48bf61a709f62",
+    "format": "teacher_deepseek_v1_sprint05_continued",
+    "base_ok": true,
+    "meta_keys": [
+     "seed",
+     "steps",
+     "tag"
+    ],
+    "meta": {
+     "seed": 505,
+     "steps": 100,
+     "tag": "c6"
+    },
+    "embedded_data_hashes": {
+     "train_sha256": null,
+     "val_sha256": null,
+     "replay_sha256": null
+    }
+   },
+   "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step300.pt": {
+    "exists": true,
+    "sha256": "af0e17ed5f2f15856ab33cfe5b0edf89ee8a383acdba3b16f7bf97ee67f46a4b",
+    "format": "teacher_deepseek_v1_sprint05_continued",
+    "base_ok": true,
+    "meta_keys": [
+     "seed",
+     "steps",
+     "tag"
+    ],
+    "meta": {
+     "seed": 505,
+     "steps": 300,
+     "tag": "c6"
+    },
+    "embedded_data_hashes": {
+     "train_sha256": null,
+     "val_sha256": null,
+     "replay_sha256": null
+    }
+   },
+   "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step600.pt": {
+    "exists": true,
+    "sha256": "65f1eb5ceebd80dd93edca10c6e2774fa1927bf40cd7baa8f2d73109e9b64767",
+    "format": "teacher_deepseek_v1_sprint05_continued",
+    "base_ok": true,
+    "meta_keys": [
+     "seed",
+     "steps",
+     "tag"
+    ],
+    "meta": {
+     "seed": 505,
+     "steps": 600,
+     "tag": "c6"
+    },
+    "embedded_data_hashes": {
+     "train_sha256": null,
+     "val_sha256": null,
+     "replay_sha256": null
+    }
+   },
+   "artifacts/c6_seed606/teacher_deepseek_c6_seed606.pt": {
+    "exists": true,
+    "sha256": "67c4a80fcaeb4ca46e20fac2bab20f668e85ea41a05e7e5a04189d60e4ce5949",
+    "format": "teacher_deepseek_v1_sprint05_continued",
+    "base_ok": true,
+    "meta_keys": [
+     "batch_size",
+     "lr",
+     "replay_frac",
+     "replay_sha256",
+     "seed",
+     "steps",
+     "tag",
+     "targets",
+     "train_rows",
+     "train_sha256",
+     "val_rows",
+     "val_sha256"
+    ],
+    "meta": {
+     "seed": 606,
+     "steps": 600,
+     "tag": "c6",
+     "batch_size": 16,
+     "lr": 0.0003,
+     "replay_frac": 0.25,
+     "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+     "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+     "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08",
+     "targets": 159272,
+     "train_rows": 9050,
+     "val_rows": 930
+    },
+    "embedded_data_hashes": {
+     "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+     "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+     "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08"
+    }
+   },
+   "artifacts/c6_seed707/teacher_deepseek_c6_seed707.pt": {
+    "exists": false,
+    "sha256": null,
+    "format": null,
+    "base_ok": null,
+    "meta_keys": null,
+    "meta": null,
+    "embedded_data_hashes": null
+   },
+   "artifacts/r6_seed505/teacher_deepseek_r6_seed505.pt": {
+    "exists": false,
+    "sha256": null,
+    "format": null,
+    "base_ok": null,
+    "meta_keys": null,
+    "meta": null,
+    "embedded_data_hashes": null
+   },
+   "artifacts/c4_seed505/teacher_deepseek_c4_seed505.pt": {
+    "exists": false,
+    "sha256": null,
+    "format": null,
+    "base_ok": null,
+    "meta_keys": null,
+    "meta": null,
+    "embedded_data_hashes": null
+   },
+   "artifacts/pilot_lr1e4/teacher_deepseek_pilot1e4_seed9001.pt": {
+    "exists": true,
+    "sha256": "17c7e11b548a14940dc1d2ee3f7972e44a0bcddcd9e7f93539ef4575307df5ff",
+    "format": "teacher_deepseek_v1_sprint05_continued",
+    "base_ok": true,
+    "meta_keys": [
+     "batch_size",
+     "lr",
+     "replay_frac",
+     "replay_sha256",
+     "seed",
+     "steps",
+     "tag",
+     "targets",
+     "train_rows",
+     "train_sha256",
+     "val_rows",
+     "val_sha256"
+    ],
+    "meta": {
+     "seed": 9001,
+     "steps": 400,
+     "tag": "pilot1e4",
+     "batch_size": 16,
+     "lr": 0.0001,
+     "replay_frac": 0.25,
+     "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+     "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+     "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08",
+     "targets": 107215,
+     "train_rows": 9050,
+     "val_rows": 930
+    },
+    "embedded_data_hashes": {
+     "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+     "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+     "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08"
+    }
+   },
+   "artifacts/pilot_lr3e4/teacher_deepseek_pilot3e4_seed9001.pt": {
+    "exists": true,
+    "sha256": "aa42f3b1e6d291f1c2bf8495e1c231943ef9eff1e6a2788c4bcc2e50b1e5d084",
+    "format": "teacher_deepseek_v1_sprint05_continued",
+    "base_ok": true,
+    "meta_keys": [
+     "batch_size",
+     "lr",
+     "replay_frac",
+     "replay_sha256",
+     "seed",
+     "steps",
+     "tag",
+     "targets",
+     "train_rows",
+     "train_sha256",
+     "val_rows",
+     "val_sha256"
+    ],
+    "meta": {
+     "seed": 9001,
+     "steps": 400,
+     "tag": "pilot3e4",
+     "batch_size": 16,
+     "lr": 0.0003,
+     "replay_frac": 0.25,
+     "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+     "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+     "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08",
+     "targets": 107215,
+     "train_rows": 9050,
+     "val_rows": 930
+    },
+    "embedded_data_hashes": {
+     "train_sha256": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+     "val_sha256": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+     "replay_sha256": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08"
+    }
+   }
+  },
+  "reproducibility": {
+   "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step600.pt": {
+    "reload_state_dict_bitwise_equal": true,
+    "logits_fingerprint_across_processes": {
+     "equal": true,
+     "values": [
+      "{\"argmax_last\": 52, \"prompt\": \"1\\u52a01\\u7b49\\u4e8e\\u591a\\u5c11?\\nA:\", \"repeat_equal\": true, \"sha256\": \"f8d28c47a895ad713d52900a0ddfec37e9a2012ea16c812e3e78e685b2dee339\"}",
+      "{\"argmax_last\": 52, \"prompt\": \"1\\u52a01\\u7b49\\u4e8e\\u591a\\u5c11?\\nA:\", \"repeat_equal\": true, \"sha256\": \"f8d28c47a895ad713d52900a0ddfec37e9a2012ea16c812e3e78e685b2dee339\"}"
+     ]
+    }
+   },
+   "artifacts/c6_seed606/teacher_deepseek_c6_seed606.pt": {
+    "reload_state_dict_bitwise_equal": true
+   }
+  }
+ },
+ "protocol_compliance": {
+  "test_used_for_training_or_selection": "no evidence found",
+  "evidence": {
+   "training_logs_mention_test_jsonl": "all false (see checks.json)",
+   "trainer_reads_test_data": "no (only manifest test sha256 for freeze metadata)",
+   "test_evaluations_present": [
+    "eval_base_sprint05_test_subset.json (0/160)",
+    "eval_c6_505_step600_test_subset.json (36/160)",
+    "eval_c6_606_test_subset.json (31/160)"
+   ],
+   "note": "no multi-step test-based selection record exists; test was used for final reporting only"
+  },
+  "resolved_during_eval": [
+   "protocol line 3 now states §9 amendments were appended after first test numbers were recorded and decisions taken before the corresponding test evaluation launched — consistent with mtimes",
+   "protocol §5 now states planned 1200 steps/snapshots and executed 600 with S*=600 as compute-bounded choice (matches EXIT:143 log)",
+   "evaluation budget deviation 8/10/10/24 recorded in §9.6",
+   "selected ckpt provenance recorded in results/c6_505_step600_provenance.json (base/data hashes, training params, snapshot limitation)",
+   "summary.md now includes base row (0/160), not-completed arms, comparison basis"
+  ],
+  "remaining_deviations": [
+   {
+    "id": "D1",
+    "issue": "PROTOCOL §9 intro still says amendments \"reported here before the test numbers were read\" while line 3 says appended after — internal contradiction",
+    "severity": "minor wording",
+    "impact": "none on data; fix wording"
+   },
+   {
+    "id": "D2",
+    "issue": "§9.6 says the independent grader used the same 8/10/10/24 budgets; this independent grader used protocol budgets 10/12/12/32 and got identical exact counts (exact_lead_budget == exact on all 3 ckpts)",
+    "severity": "minor wording",
+    "impact": "none observed, but sentence should be corrected"
+   },
+   {
+    "id": "D3",
+    "issue": "validation-based S* selection not persisted: results/val_c6_505_step600.json absent; S*=600 rests on §5/§9 statement and val loss at step 400 only",
+    "severity": "record gap",
+    "impact": "S* not a validated optimum (admitted in §5/§9)"
+   },
+   {
+    "id": "D4",
+    "issue": "selected ckpt embedded meta still {seed,steps,tag} only and no ladder training-record JSON; §8 formal requirement satisfied only externally via provenance JSON",
+    "severity": "provenance (mitigated)",
+    "impact": "ship provenance JSON with the checkpoint"
+   },
+   {
+    "id": "D5",
+    "issue": "summary.md still omits §7 required limitations (1.24M/synthetic/single CPU/seed spread) and §7 acceptance-rule outcome",
+    "severity": "report completeness",
+    "impact": "minor"
+   },
+   {
+    "id": "D6",
+    "issue": "R6 replay-only and C4 capacity controls not completed; third seed 707 aborted",
+    "severity": "scientific attribution gap",
+    "impact": "cannot attribute gain to curriculum vs extra training/replay; conclusion must be limited"
+   }
+  ],
+  "verdict_on_test_contamination": "no leakage or test-use found by independent scan",
+  "amendment_checked_sha256": "6ae48ed26463f4d3a76431ffa18e7f68bb4802fa8872f6ccf4910b46299ce30a"
+ },
+ "verdict": {
+  "handoff": "needs-work",
+  "metric_level": "accept (subset): candidate > base replicates exactly; §7 rules pass on the 160-row subset (2 of 3 planned seeds)",
+  "summary": "Independent reimplementation reproduces the Lead subset metrics exactly (base 0/160; C6-505 36/160; C6-606 31/160; per-task count diff 0 on all 48 task/checkpoint cells). Hashes, no-leakage scan, test-answer recomputation and determinism pass. Remaining issues are documentation-level (protocol §9 wording self-contradiction, §9.6 statement about independent-grader budgets, missing validation-selection record, embedded ckpt meta, SUMMARY limitations) and mostly mitigated during this evaluation; the substantive scientific gap is that R6/C4 controls are missing so the curriculum-vs-extra-training attribution is unproven.",
+  "required_before_accept": [
+   "Fix PROTOCOL §9 intro wording to match line 3 (amendments appended after first test numbers; decisions taken before corresponding test eval)",
+   "Correct §9.6 sentence about the independent grader budgets (independent run used 10/12/12/32; identical exact counts observed)",
+   "Ship results/c6_505_step600_provenance.json with the checkpoint and state the embedded-meta limitation",
+   "Add §7 limitations and acceptance-rule outcome to summary.md (base 0/160, 2/3 planned seeds, subset-only)",
+   "State explicitly that curriculum-vs-extra-training attribution is unproven without R6/C4"
+  ]
+ },
+ "open_items": [
+  "full 1380-row frozen-test pass not run (160-row subset only)",
+  "R6 replay-only and C4 capacity controls not completed (cannot attribute gain to curriculum)",
+  "third seed 707 aborted; §7 seed-replication rule evaluated with 2 seeds",
+  "legacy regression suites not re-run",
+  "repo unit tests not run (independent checks substituted)"
+ ],
+ "date": "2026-12-07 02:29 Asia/Shanghai",
+ "documents_updated_during_eval": {
+  "PROTOCOL.md": {
+   "sha256": "6ae48ed26463f4d3a76431ffa18e7f68bb4802fa8872f6ccf4910b46299ce30a",
+   "mtime": "02:28:42"
+  },
+  "results/summary.md": {
+   "mtime": "02:27:29"
+  },
+  "results/c6_505_step600_provenance.json": {
+   "mtime": "02:28:32"
+  },
+  "results/eval_base_sprint05_test_subset.json": {
+   "mtime": "02:27:29"
+  },
+  "note": "findings below are against the latest versions seen at 02:29; earlier versions had the timeline problem now fixed in line 3"
+ }
+}

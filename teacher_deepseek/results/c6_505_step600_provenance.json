@@ -1,0 +1,33 @@
+{
+  "checkpoint": "artifacts/ladder_c6_seed505/teacher_deepseek_c6_seed505_step600.pt",
+  "sha256": "65f1eb5ceebd80dd93edca10c6e2774fa1927bf40cd7baa8f2d73109e9b64767",
+  "base_sha256": "a95d3de2d814931387f36c8731785d99a7a467906e163dea85ac2775666efa21",
+  "format": "teacher_deepseek_v1_sprint05_continued",
+  "architecture": {
+    "params": 1235456,
+    "layers": 6,
+    "context": 192,
+    "vocab": 1706
+  },
+  "training": {
+    "seed": 505,
+    "steps": 600,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "warmup": 80,
+    "replay_frac": 0.25,
+    "threads": 2
+  },
+  "data_sha256": {
+    "train": "387be6ddcb0f9e0867ce7a20e880b75923e768dfe3a3c62edf0f160de22c6977",
+    "val": "ba0a8119344b9e3923687b8a9f7d9b4b6975933ac9953639ae53dd1c1b2f32e1",
+    "replay": "4d4d5bad71d4bcce514def4f6de75a8d69fc24bb675504b1195a08f574bddd08"
+  },
+  "evidence": [
+    "results/train_records/c6_seed505_ladder.stdout.log (START/STEP/SAVED/VAL lines, EXIT:143)",
+    "results/eval_c6_505_step600_test_subset.json",
+    "results/val_c6_505_step600.json (if present)"
+  ],
+  "limitation": "This checkpoint is a mid-run snapshot saved just before the ladder process was terminated for device power; the embedded meta therefore contains only {seed, steps, tag} and no run-record JSON was written. The hashes above are taken from the frozen manifest and the log, not from the checkpoint itself.",
+  "measured_at": "2026-12-07T02:28:32+0800"
+}
