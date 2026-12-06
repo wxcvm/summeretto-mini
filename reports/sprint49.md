@@ -1,0 +1,10 @@
+# Sprint 49 — dyadic history summaries and 64K training
+
+Verified Sprint48 input SHA256 a489a03b5b4971df17ee439ba5f26325b81e4c8165a6991e494ec8a5eb1659ba. 10691136 independent parameters, vocabulary unchanged 6624. Replace pooled per-block history with disjoint binary decomposition of prior complete blocks, using mean K/V summaries; local causal block size 128. This is lossy, not equivalent to full attention. Theoretical attention pair count per head/layer at 65536 tokens: dense 2147516416, all-block pooled at same block size 20971520, dyadic 4521984, rectangular dyadic 8978432. At most 9 history slots. No direct full-attention performance comparison. First attempt killed under 4 GiB memory limit, no checkpoint. Retry adds nested per-expert 2048-token activation recomputation, preserves expert computation (small model gradient agreement tested), one completed full 65536-token backward and AdamW update, one supervised target. 16.136971655 s, whole-process peak RSS 1643.68359375 MiB, loss 2.43164682388, grad norm 29.5352897644, embedding change .00010128319. CPU PyTorch 2.10.0+cpu, 2 threads. 25 local tests pass (Sprint43–49 subset), not full historical suite. Full and weights-only model tensors match; optimizer nonempty; explicit metadata-aware restore produces finite logits with tied weights. Metadata helper supports Sprint48 and Sprint49; ordinary vanilla model loader still not integrated.
+
+Reload recall (alternate template, seeds 4990+label): 128 6/10, 1024 1/10 (all predict 5), 65536 0/4 (all predict 8, labels 0,3,6,9). No matched baseline, no semantic 64K capability, no intelligence improvement or release promotion. 8192 vocabulary, 102M recovery, 3B and 256K effective context not attained. Weights not published.
+
+Full checkpoint SHA256 e5cf7f6768b92275fc1d56e1b0a8d046e4611e9d23ca9ba134a2bda8b8858920.
+Weights-only SHA256 21beee0fda99ba4592c7ba216c691ac0c5724bd8bc51d97465c6872f46467550.
+
+Reproduce: python train49.py --checkpoint PATH_TO_SPRINT48 --expected-sha a489a03b5b4971df17ee439ba5f26325b81e4c8165a6991e494ec8a5eb1659ba --out outputs/s49 --length 65536 --block 128
