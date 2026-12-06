@@ -1,0 +1,3 @@
+# Sprint 46 — activation recomputation
+
+Recovered local results and verified checkpoint SHA256 6a2d5216eb8fe77b7b6c60d800116361651ef7737739340e32378b7ef5e3f339. 10691136 independent parameters, vocabulary 6624, one actual 16384-token update, one supervised target. Non-reentrant per-block activation checkpointing. At 1024 tokens saved-tensor cumulative bytes 285463816 -> 2780296; logit and gradient max error zero. This is not RSS savings. Update 12.2852 seconds, peak process RSS 1590.65 MiB. Recall 128:6/10 ->6/10; 1024:1/10 ->1/10. No effective 16K recall claim. 11 local regression tests passed, not full suite. Weights not published. No 102M recovery or 3B/256K validation.
